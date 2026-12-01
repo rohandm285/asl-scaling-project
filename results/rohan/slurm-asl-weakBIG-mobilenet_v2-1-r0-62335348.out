@@ -1,0 +1,24 @@
+model mobilenet_v2: 2.26M parameters, gradient size 9.0 MB in fp32
+world_size 1 | per-GPU batch 256 | global batch 256
+optimizer adamw | input pipeline CPU DataLoader
+lr 1.000e-03 (scale_lr=False) | 271 steps/epoch | 5420 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+timing: 300 steps
+  step 100/300  647.7 img/s
+  step 200/300  658.5 img/s
+  step 300/300  656.2 img/s
+
+======================================================================
+model            mobilenet_v2
+GPUs             1
+per-GPU batch    256
+global batch     256
+THROUGHPUT       656.2 img/s
+median step      192.61 ms (p90 925.99 ms)
+peak GPU memory  20.24 GB
+GPU utilization  50.2% mean, 51% median (232 samples)
+======================================================================
+RESULT_TIMED model=mobilenet_v2 world_size=1 per_gpu_batch=256 global_batch=256 throughput_img_s=656.2 median_step_ms=192.61 peak_mem_GB=20.24 gpu_util_pct=50.2
