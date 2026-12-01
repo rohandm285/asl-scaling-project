@@ -1,0 +1,565 @@
+nid004028:1240972:1240972 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004028:1240972:1240972 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240972:1240972 [0] NCCL INFO Bootstrap: Using hsn0:10.249.26.245<0>
+nid004028:1240972:1240972 [0] NCCL INFO cudaDriverVersion 13020
+nid004028:1240972:1240972 [0] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004028:1240972:1240972 [0] NCCL INFO NCCL git version stable b81d6a5a3
+nid004028:1240972:1240972 [0] NCCL INFO Comm config Blocking set to 1
+nid004028:1240972:1240972 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004028:1240972:1240972 [0] NCCL INFO Failed to open libibverbs.so[.1]
+nid004028:1240972:1240972 [0] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004028:1240972:1240972 [0] NCCL INFO Failed to initialize NET plugin IB
+nid004028:1240972:1240972 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240972:1240972 [0] NCCL INFO NET/Socket : Using [0]hsn0:10.249.26.245<0> [1]hsn0:chn:128.55.67.78<0> [2]hsn1:10.249.26.246<0> [3]hsn2:10.249.33.95<0> [4]hsn3:10.249.32.95<0>
+nid004028:1240972:1240972 [0] NCCL INFO Initialized NET plugin Socket
+nid004028:1240972:1240972 [0] NCCL INFO Assigned NET plugin Socket to comm
+nid004028:1240972:1240972 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:05] nid004028:1240972:1240972 [0] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004028:1240972:1240972 [0] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004028:1240972:1240972 [0] NCCL INFO Failed to initialize any GIN plugin
+nid004028:1240972:1240972 [0] NCCL INFO Using network Socket
+nid004028:1240972:1240972 [0] NCCL INFO [Rank 0] ncclCommInitRankConfig comm 0x56510a9c8180 rank 0 nranks 8 cudaDev 0 nvmlDev 0 busId 3000 commId 0x135d1ecb86032bed - Init START
+nid004028:1240972:1240972 [0] NCCL INFO RAS client listening socket at ::1<28028>
+nid004028:1240972:1240972 [0] NCCL INFO Bootstrap timings total 0.222487 (create 0.000042, send 0.000117, recv 0.000159, ring 0.000200, delay 0.000001)
+nid004028:1240972:1240972 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity = 48-63,112-127 ; CPU affinity = 0-7,64-71).
+nid004028:1240972:1240972 [0] NCCL INFO NVLS multicast support is not available on dev 0 (NVLS_NCHANNELS 0)
+nid004028:1240972:1240972 [0] NCCL INFO comm 0x56510a9c8180 rank 0 nRanks 8 nNodes 2 localRanks 4 localRank 0 MNNVL 0
+nid004028:1240972:1240972 [0] NCCL INFO Channel 00/08 : 0 3 2 1 5 6 7 4
+nid004028:1240972:1240972 [0] NCCL INFO Channel 01/08 : 0 4 7 6 5 1 2 3
+nid004028:1240972:1240972 [0] NCCL INFO Channel 02/08 : 0 1 3 7 4 5 6 2
+nid004028:1240972:1240972 [0] NCCL INFO Channel 03/08 : 0 1 2 6 4 5 7 3
+nid004028:1240972:1240972 [0] NCCL INFO Channel 04/08 : 0 3 2 1 5 6 7 4
+nid004028:1240972:1240972 [0] NCCL INFO Channel 05/08 : 0 4 7 6 5 1 2 3
+nid004028:1240972:1240972 [0] NCCL INFO Channel 06/08 : 0 1 3 7 4 5 6 2
+nid004028:1240972:1240972 [0] NCCL INFO Channel 07/08 : 0 1 2 6 4 5 7 3
+nid004028:1240972:1240972 [0] NCCL INFO Trees [0] 3/4/-1->0->-1 [1] 2/-1/-1->0->1 [2] 1/-1/-1->0->2 [3] -1/-1/-1->0->3 [4] 3/-1/-1->0->4 [5] 2/-1/-1->0->1 [6] 1/-1/-1->0->2 [7] -1/-1/-1->0->3
+nid004028:1240972:1240972 [0] NCCL INFO P2P Chunksize set to 131072
+nid004028:1240972:1240972 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004028:1240972:1240972 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004028:1240972:1241051 [0] NCCL INFO [Proxy Service] Device 0 CPU core 71
+nid004028:1240972:1241053 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 2
+nid004028:1240972:1240972 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004028:1240972:1240972 [0] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004028:1240972:1240972 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004028:1240972:1240972 [0] NCCL INFO Symmetric VA size=40GB
+nid004029:1232624:1232624 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004029:1232624:1232624 [0] NCCL INFO cudaDriverVersion 13020
+nid004029:1232624:1232624 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232624:1232624 [0] NCCL INFO Bootstrap: Using hsn0:10.249.27.21<0>
+nid004029:1232624:1232624 [0] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004029:1232624:1232624 [0] NCCL INFO NCCL git version stable b81d6a5a3
+nid004029:1232624:1232624 [0] NCCL INFO Comm config Blocking set to 1
+nid004029:1232624:1232624 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004029:1232624:1232624 [0] NCCL INFO Failed to open libibverbs.so[.1]
+nid004029:1232624:1232624 [0] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004029:1232624:1232624 [0] NCCL INFO Failed to initialize NET plugin IB
+nid004029:1232624:1232624 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232624:1232624 [0] NCCL INFO NET/Socket : Using [0]hsn0:10.249.27.21<0> [1]hsn0:chn:128.55.66.164<0> [2]hsn1:10.249.27.22<0> [3]hsn2:10.249.33.103<0> [4]hsn3:10.249.32.103<0>
+nid004029:1232624:1232624 [0] NCCL INFO Initialized NET plugin Socket
+nid004029:1232624:1232624 [0] NCCL INFO Assigned NET plugin Socket to comm
+nid004029:1232624:1232624 [0] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:06] nid004029:1232624:1232624 [0] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004029:1232624:1232624 [0] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004029:1232624:1232624 [0] NCCL INFO Failed to initialize any GIN plugin
+nid004029:1232624:1232624 [0] NCCL INFO Using network Socket
+nid004029:1232624:1232624 [0] NCCL INFO [Rank 4] ncclCommInitRankConfig comm 0x55c001934660 rank 4 nranks 8 cudaDev 0 nvmlDev 0 busId 3000 commId 0x135d1ecb86032bed - Init START
+nid004029:1232624:1232624 [0] NCCL INFO RAS client listening socket at ::1<28028>
+nid004029:1232624:1232624 [0] NCCL INFO Bootstrap timings total 0.001952 (create 0.000046, send 0.000187, recv 0.000472, ring 0.000792, delay 0.000001)
+nid004029:1232624:1232624 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity = 48-63,112-127 ; CPU affinity = 0-7,64-71).
+nid004029:1232624:1232624 [0] NCCL INFO NVLS multicast support is not available on dev 0 (NVLS_NCHANNELS 0)
+nid004029:1232624:1232624 [0] NCCL INFO comm 0x55c001934660 rank 4 nRanks 8 nNodes 2 localRanks 4 localRank 0 MNNVL 0
+nid004029:1232624:1232624 [0] NCCL INFO Trees [0] 7/-1/-1->4->0 [1] 6/-1/-1->4->5 [2] 5/-1/-1->4->6 [3] -1/-1/-1->4->7 [4] 7/0/-1->4->-1 [5] 6/-1/-1->4->5 [6] 5/-1/-1->4->6 [7] -1/-1/-1->4->7
+nid004029:1232624:1232624 [0] NCCL INFO P2P Chunksize set to 131072
+nid004029:1232624:1232624 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004029:1232624:1232624 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004029:1232624:1232702 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 5
+nid004029:1232624:1232699 [0] NCCL INFO [Proxy Service] Device 0 CPU core 4
+nid004029:1232624:1232624 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004029:1232624:1232624 [0] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004029:1232624:1232624 [0] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004029:1232624:1232624 [0] NCCL INFO Symmetric VA size=40GB
+nid004029:1232624:1232624 [0] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004029:1232624:1232624 [0] NCCL INFO ncclCommInitRankConfig comm 0x55c001934660 rank 4 nranks 8 cudaDev 0 nvmlDev 0 busId 3000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004029:1232624:1232624 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 4 nranks 8 total 0.32 (kernels 0.15, alloc 0.09, bootstrap 0.00, allgathers 0.00, topo 0.03, graphs 0.01, connections 0.03, rest 0.01)
+nid004029:1232624:1232624 [0] NCCL INFO Channel 01/0 : 4[0] -> 5[1] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004029:1232627:1232627 [1] NCCL INFO cudaDriverVersion 13020
+nid004029:1232627:1232627 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232627:1232627 [1] NCCL INFO Bootstrap: Using hsn0:10.249.27.21<0>
+nid004029:1232627:1232627 [1] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004029:1232627:1232627 [1] NCCL INFO NCCL git version stable b81d6a5a3
+nid004029:1232627:1232627 [1] NCCL INFO Comm config Blocking set to 1
+nid004029:1232627:1232627 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004029:1232627:1232627 [1] NCCL INFO Failed to open libibverbs.so[.1]
+nid004029:1232627:1232627 [1] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004029:1232627:1232627 [1] NCCL INFO Failed to initialize NET plugin IB
+nid004029:1232627:1232627 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232627:1232627 [1] NCCL INFO NET/Socket : Using [0]hsn0:10.249.27.21<0> [1]hsn0:chn:128.55.66.164<0> [2]hsn1:10.249.27.22<0> [3]hsn2:10.249.33.103<0> [4]hsn3:10.249.32.103<0>
+nid004029:1232627:1232627 [1] NCCL INFO Initialized NET plugin Socket
+nid004029:1232627:1232627 [1] NCCL INFO Assigned NET plugin Socket to comm
+nid004029:1232627:1232627 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:06] nid004029:1232627:1232627 [1] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004029:1232627:1232627 [1] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004029:1232627:1232627 [1] NCCL INFO Failed to initialize any GIN plugin
+nid004029:1232627:1232627 [1] NCCL INFO Using network Socket
+nid004029:1232627:1232627 [1] NCCL INFO [Rank 5] ncclCommInitRankConfig comm 0x55ed505f4ae0 rank 5 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0x135d1ecb86032bed - Init START
+nid004029:1232627:1232627 [1] NCCL INFO RAS client listening socket at ::1<28028>
+nid004029:1232627:1232627 [1] NCCL INFO Bootstrap timings total 0.002914 (create 0.000045, send 0.000174, recv 0.000387, ring 0.000816, delay 0.000001)
+nid004029:1232627:1232627 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is empty, ignoring. (GPU affinity = 32-47,96-111 ; CPU affinity = 16-23,80-87).
+nid004029:1232627:1232627 [1] NCCL INFO NVLS multicast support is not available on dev 1 (NVLS_NCHANNELS 0)
+nid004029:1232627:1232627 [1] NCCL INFO comm 0x55ed505f4ae0 rank 5 nRanks 8 nNodes 2 localRanks 4 localRank 1 MNNVL 0
+nid004029:1232627:1232627 [1] NCCL INFO Trees [0] -1/-1/-1->5->6 [1] 4/-1/-1->5->7 [2] 7/-1/-1->5->4 [3] 6/-1/-1->5->1 [4] -1/-1/-1->5->6 [5] 4/-1/-1->5->7 [6] 7/-1/-1->5->4 [7] 6/1/-1->5->-1
+nid004029:1232627:1232627 [1] NCCL INFO P2P Chunksize set to 131072
+nid004029:1232627:1232627 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004029:1232627:1232627 [1] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004029:1232627:1232698 [0] NCCL INFO [Proxy Service] Device 1 CPU core 81
+nid004029:1232627:1232701 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 18
+nid004029:1232627:1232627 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004029:1232627:1232627 [1] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004029:1232627:1232627 [1] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004029:1232627:1232627 [1] NCCL INFO Symmetric VA size=40GB
+nid004029:1232627:1232627 [1] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004029:1232627:1232627 [1] NCCL INFO ncclCommInitRankConfig comm 0x55ed505f4ae0 rank 5 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004029:1232627:1232627 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 5 nranks 8 total 0.32 (kernels 0.15, alloc 0.09, bootstrap 0.00, allgathers 0.00, topo 0.03, graphs 0.01, connections 0.03, rest 0.01)
+nid004029:1232627:1232627 [1] NCCL INFO Channel 00/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004029:1232626:1232626 [2] NCCL INFO cudaDriverVersion 13020
+nid004029:1232626:1232626 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232626:1232626 [2] NCCL INFO Bootstrap: Using hsn0:10.249.27.21<0>
+nid004029:1232626:1232626 [2] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004029:1232626:1232626 [2] NCCL INFO NCCL git version stable b81d6a5a3
+nid004029:1232626:1232626 [2] NCCL INFO Comm config Blocking set to 1
+nid004029:1232626:1232626 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004029:1232626:1232626 [2] NCCL INFO Failed to open libibverbs.so[.1]
+nid004029:1232626:1232626 [2] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004029:1232626:1232626 [2] NCCL INFO Failed to initialize NET plugin IB
+nid004029:1232626:1232626 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232626:1232626 [2] NCCL INFO NET/Socket : Using [0]hsn0:10.249.27.21<0> [1]hsn0:chn:128.55.66.164<0> [2]hsn1:10.249.27.22<0> [3]hsn2:10.249.33.103<0> [4]hsn3:10.249.32.103<0>
+nid004029:1232626:1232626 [2] NCCL INFO Initialized NET plugin Socket
+nid004029:1232626:1232626 [2] NCCL INFO Assigned NET plugin Socket to comm
+nid004029:1232626:1232626 [2] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:06] nid004029:1232626:1232626 [2] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004029:1232626:1232626 [2] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004029:1232626:1232626 [2] NCCL INFO Failed to initialize any GIN plugin
+nid004029:1232626:1232626 [2] NCCL INFO Using network Socket
+nid004029:1232626:1232626 [2] NCCL INFO [Rank 6] ncclCommInitRankConfig comm 0x561035ba8730 rank 6 nranks 8 cudaDev 2 nvmlDev 2 busId 82000 commId 0x135d1ecb86032bed - Init START
+nid004029:1232626:1232626 [2] NCCL INFO RAS client listening socket at ::1<28028>
+nid004029:1232626:1232626 [2] NCCL INFO Bootstrap timings total 0.007524 (create 0.000050, send 0.000222, recv 0.006289, ring 0.000531, delay 0.000001)
+nid004029:1232626:1232626 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is empty, ignoring. (GPU affinity = 16-31,80-95 ; CPU affinity = 32-39,96-103).
+nid004029:1232626:1232626 [2] NCCL INFO NVLS multicast support is not available on dev 2 (NVLS_NCHANNELS 0)
+nid004029:1232626:1232626 [2] NCCL INFO comm 0x561035ba8730 rank 6 nRanks 8 nNodes 2 localRanks 4 localRank 2 MNNVL 0
+nid004029:1232626:1232626 [2] NCCL INFO Trees [0] 5/-1/-1->6->7 [1] -1/-1/-1->6->4 [2] 4/-1/-1->6->2 [3] 7/-1/-1->6->5 [4] 5/-1/-1->6->7 [5] -1/-1/-1->6->4 [6] 4/2/-1->6->-1 [7] 7/-1/-1->6->5
+nid004029:1232626:1232626 [2] NCCL INFO P2P Chunksize set to 131072
+nid004029:1232626:1232626 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004029:1232626:1232626 [2] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004029:1232626:1232700 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 39
+nid004029:1232626:1232697 [0] NCCL INFO [Proxy Service] Device 2 CPU core 38
+nid004029:1232626:1232626 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004029:1232626:1232626 [2] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004029:1232626:1232626 [2] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004029:1232626:1232626 [2] NCCL INFO Symmetric VA size=40GB
+nid004029:1232626:1232626 [2] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004029:1232626:1232626 [2] NCCL INFO ncclCommInitRankConfig comm 0x561035ba8730 rank 6 nranks 8 cudaDev 2 nvmlDev 2 busId 82000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004029:1232626:1232626 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 6 nranks 8 total 0.32 (kernels 0.15, alloc 0.09, bootstrap 0.01, allgathers 0.00, topo 0.02, graphs 0.01, connections 0.03, rest 0.01)
+nid004029:1232626:1232626 [2] NCCL INFO Channel 00/0 : 6[2] -> 7[3] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004028:1240973:1240973 [1] NCCL INFO cudaDriverVersion 13020
+nid004028:1240973:1240973 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240973:1240973 [1] NCCL INFO Bootstrap: Using hsn0:10.249.26.245<0>
+nid004028:1240973:1240973 [1] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004028:1240973:1240973 [1] NCCL INFO NCCL git version stable b81d6a5a3
+nid004028:1240973:1240973 [1] NCCL INFO Comm config Blocking set to 1
+nid004028:1240973:1240973 [1] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004028:1240973:1240973 [1] NCCL INFO Failed to open libibverbs.so[.1]
+nid004028:1240973:1240973 [1] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004028:1240973:1240973 [1] NCCL INFO Failed to initialize NET plugin IB
+nid004028:1240973:1240973 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240973:1240973 [1] NCCL INFO NET/Socket : Using [0]hsn0:10.249.26.245<0> [1]hsn0:chn:128.55.67.78<0> [2]hsn1:10.249.26.246<0> [3]hsn2:10.249.33.95<0> [4]hsn3:10.249.32.95<0>
+nid004028:1240973:1240973 [1] NCCL INFO Initialized NET plugin Socket
+nid004028:1240973:1240973 [1] NCCL INFO Assigned NET plugin Socket to comm
+nid004028:1240973:1240973 [1] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:05] nid004028:1240973:1240973 [1] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004028:1240973:1240973 [1] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004028:1240973:1240973 [1] NCCL INFO Failed to initialize any GIN plugin
+nid004028:1240973:1240973 [1] NCCL INFO Using network Socket
+nid004028:1240973:1240973 [1] NCCL INFO [Rank 1] ncclCommInitRankConfig comm 0x55652bae05b0 rank 1 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0x135d1ecb86032bed - Init START
+nid004028:1240973:1240973 [1] NCCL INFO RAS client listening socket at ::1<28028>
+nid004028:1240973:1240973 [1] NCCL INFO Bootstrap timings total 0.225850 (create 0.000047, send 0.000119, recv 0.004619, ring 0.220699, delay 0.000001)
+nid004028:1240973:1240973 [1] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 1 is empty, ignoring. (GPU affinity = 32-47,96-111 ; CPU affinity = 16-23,80-87).
+nid004028:1240973:1240973 [1] NCCL INFO NVLS multicast support is not available on dev 1 (NVLS_NCHANNELS 0)
+nid004028:1240973:1240973 [1] NCCL INFO comm 0x55652bae05b0 rank 1 nRanks 8 nNodes 2 localRanks 4 localRank 1 MNNVL 0
+nid004028:1240973:1240973 [1] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 0/-1/-1->1->3 [2] 3/-1/-1->1->0 [3] 2/5/-1->1->-1 [4] -1/-1/-1->1->2 [5] 0/-1/-1->1->3 [6] 3/-1/-1->1->0 [7] 2/-1/-1->1->5
+nid004028:1240973:1240973 [1] NCCL INFO P2P Chunksize set to 131072
+nid004028:1240973:1240973 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004028:1240973:1240973 [1] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004028:1240973:1241048 [0] NCCL INFO [Proxy Service] Device 1 CPU core 23
+nid004028:1240973:1241052 [0] NCCL INFO [Proxy Service UDS] Device 1 CPU core 81
+nid004028:1240973:1240973 [1] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004028:1240973:1240973 [1] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004028:1240973:1240973 [1] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004028:1240973:1240973 [1] NCCL INFO Symmetric VA size=40GB
+nid004028:1240973:1240973 [1] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004028:1240973:1240973 [1] NCCL INFO ncclCommInitRankConfig comm 0x55652bae05b0 rank 1 nranks 8 cudaDev 1 nvmlDev 1 busId 41000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004028:1240973:1240973 [1] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 8 total 0.50 (kernels 0.11, alloc 0.09, bootstrap 0.23, allgathers 0.00, topo 0.03, graphs 0.01, connections 0.02, rest 0.01)
+nid004028:1240973:1240973 [1] NCCL INFO Channel 00/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004028:1240971:1240971 [2] NCCL INFO cudaDriverVersion 13020
+nid004028:1240971:1240971 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240971:1240971 [2] NCCL INFO Bootstrap: Using hsn0:10.249.26.245<0>
+nid004028:1240971:1240971 [2] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004028:1240971:1240971 [2] NCCL INFO NCCL git version stable b81d6a5a3
+nid004028:1240971:1240971 [2] NCCL INFO Comm config Blocking set to 1
+nid004028:1240971:1240971 [2] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004028:1240971:1240971 [2] NCCL INFO Failed to open libibverbs.so[.1]
+nid004028:1240971:1240971 [2] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004028:1240971:1240971 [2] NCCL INFO Failed to initialize NET plugin IB
+nid004028:1240971:1240971 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240971:1240971 [2] NCCL INFO NET/Socket : Using [0]hsn0:10.249.26.245<0> [1]hsn0:chn:128.55.67.78<0> [2]hsn1:10.249.26.246<0> [3]hsn2:10.249.33.95<0> [4]hsn3:10.249.32.95<0>
+nid004028:1240971:1240971 [2] NCCL INFO Initialized NET plugin Socket
+nid004028:1240971:1240971 [2] NCCL INFO Assigned NET plugin Socket to comm
+nid004028:1240971:1240971 [2] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:05] nid004028:1240971:1240971 [2] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004028:1240971:1240971 [2] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004028:1240971:1240971 [2] NCCL INFO Failed to initialize any GIN plugin
+nid004028:1240971:1240971 [2] NCCL INFO Using network Socket
+nid004028:1240971:1240971 [2] NCCL INFO [Rank 2] ncclCommInitRankConfig comm 0x55641a73e820 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId 82000 commId 0x135d1ecb86032bed - Init START
+nid004028:1240971:1240971 [2] NCCL INFO RAS client listening socket at ::1<28028>
+nid004028:1240971:1240971 [2] NCCL INFO Bootstrap timings total 0.221387 (create 0.000045, send 0.000118, recv 0.000289, ring 0.220556, delay 0.000001)
+nid004028:1240971:1240971 [2] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 2 is empty, ignoring. (GPU affinity = 16-31,80-95 ; CPU affinity = 32-39,96-103).
+nid004028:1240971:1240971 [2] NCCL INFO NVLS multicast support is not available on dev 2 (NVLS_NCHANNELS 0)
+nid004028:1240971:1240971 [2] NCCL INFO comm 0x55641a73e820 rank 2 nRanks 8 nNodes 2 localRanks 4 localRank 2 MNNVL 0
+nid004028:1240971:1240971 [2] NCCL INFO Trees [0] 1/-1/-1->2->3 [1] -1/-1/-1->2->0 [2] 0/6/-1->2->-1 [3] 3/-1/-1->2->1 [4] 1/-1/-1->2->3 [5] -1/-1/-1->2->0 [6] 0/-1/-1->2->6 [7] 3/-1/-1->2->1
+nid004028:1240971:1240971 [2] NCCL INFO P2P Chunksize set to 131072
+nid004028:1240971:1240971 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004028:1240971:1240971 [2] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004028:1240971:1241050 [0] NCCL INFO [Proxy Service] Device 2 CPU core 97
+nid004028:1240971:1241054 [0] NCCL INFO [Proxy Service UDS] Device 2 CPU core 98
+nid004028:1240971:1240971 [2] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004028:1240971:1240971 [2] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004028:1240971:1240971 [2] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004028:1240971:1240971 [2] NCCL INFO Symmetric VA size=40GB
+nid004028:1240971:1240971 [2] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004028:1240971:1240971 [2] NCCL INFO ncclCommInitRankConfig comm 0x55641a73e820 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId 82000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004028:1240971:1240971 [2] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 8 total 0.49 (kernels 0.11, alloc 0.08, bootstrap 0.22, allgathers 0.00, topo 0.03, graphs 0.01, connections 0.02, rest 0.01)
+nid004028:1240971:1240971 [2] NCCL INFO Channel 00/0 : 2[2] -> 3[3] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004029:1232625:1232625 [3] NCCL INFO cudaDriverVersion 13020
+nid004029:1232625:1232625 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232625:1232625 [3] NCCL INFO Bootstrap: Using hsn0:10.249.27.21<0>
+nid004029:1232625:1232625 [3] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004029:1232625:1232625 [3] NCCL INFO NCCL git version stable b81d6a5a3
+nid004029:1232625:1232625 [3] NCCL INFO Comm config Blocking set to 1
+nid004029:1232625:1232625 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004029:1232625:1232625 [3] NCCL INFO Failed to open libibverbs.so[.1]
+nid004029:1232625:1232625 [3] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004029:1232625:1232625 [3] NCCL INFO Failed to initialize NET plugin IB
+nid004029:1232625:1232625 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004029:1232625:1232625 [3] NCCL INFO NET/Socket : Using [0]hsn0:10.249.27.21<0> [1]hsn0:chn:128.55.66.164<0> [2]hsn1:10.249.27.22<0> [3]hsn2:10.249.33.103<0> [4]hsn3:10.249.32.103<0>
+nid004029:1232625:1232625 [3] NCCL INFO Initialized NET plugin Socket
+nid004029:1232625:1232625 [3] NCCL INFO Assigned NET plugin Socket to comm
+nid004029:1232625:1232625 [3] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:06] nid004029:1232625:1232625 [3] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004029:1232625:1232625 [3] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004029:1232625:1232625 [3] NCCL INFO Failed to initialize any GIN plugin
+nid004029:1232625:1232625 [3] NCCL INFO Using network Socket
+nid004029:1232625:1232625 [3] NCCL INFO [Rank 7] ncclCommInitRankConfig comm 0x557542b77a50 rank 7 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0x135d1ecb86032bed - Init START
+nid004029:1232625:1232625 [3] NCCL INFO RAS client listening socket at ::1<28028>
+nid004029:1232625:1232625 [3] NCCL INFO Bootstrap timings total 0.002003 (create 0.000046, send 0.000226, recv 0.000919, ring 0.000266, delay 0.000001)
+nid004029:1232625:1232625 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is empty, ignoring. (GPU affinity = 0-15,64-79 ; CPU affinity = 48-55,112-119).
+nid004029:1232625:1232625 [3] NCCL INFO NVLS multicast support is not available on dev 3 (NVLS_NCHANNELS 0)
+nid004029:1232625:1232625 [3] NCCL INFO comm 0x557542b77a50 rank 7 nRanks 8 nNodes 2 localRanks 4 localRank 3 MNNVL 0
+nid004029:1232625:1232625 [3] NCCL INFO Trees [0] 6/-1/-1->7->4 [1] 5/-1/-1->7->3 [2] -1/-1/-1->7->5 [3] 4/-1/-1->7->6 [4] 6/-1/-1->7->4 [5] 5/3/-1->7->-1 [6] -1/-1/-1->7->5 [7] 4/-1/-1->7->6
+nid004029:1232625:1232625 [3] NCCL INFO P2P Chunksize set to 131072
+nid004029:1232625:1232625 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004029:1232625:1232625 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004029:1232625:1232703 [0] NCCL INFO [Proxy Service] Device 3 CPU core 113
+nid004029:1232625:1232704 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 50
+nid004029:1232625:1232625 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004029:1232625:1232625 [3] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004029:1232625:1232625 [3] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004029:1232625:1232625 [3] NCCL INFO Symmetric VA size=40GB
+nid004029:1232625:1232625 [3] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004029:1232625:1232625 [3] NCCL INFO ncclCommInitRankConfig comm 0x557542b77a50 rank 7 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004029:1232625:1232625 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 7 nranks 8 total 0.32 (kernels 0.15, alloc 0.09, bootstrap 0.00, allgathers 0.00, topo 0.02, graphs 0.01, connections 0.03, rest 0.01)
+nid004029:1232625:1232707 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 115
+nid004028:1240974:1240974 [3] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+nid004028:1240974:1240974 [3] NCCL INFO cudaDriverVersion 13020
+nid004028:1240974:1240974 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240974:1240974 [3] NCCL INFO Bootstrap: Using hsn0:10.249.26.245<0>
+nid004028:1240974:1240974 [3] NCCL INFO NCCL version 2.29.7+cuda13.2
+nid004028:1240974:1240974 [3] NCCL INFO NCCL git version stable b81d6a5a3
+nid004028:1240974:1240974 [3] NCCL INFO Comm config Blocking set to 1
+nid004028:1240974:1240974 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+nid004028:1240974:1240974 [3] NCCL INFO Failed to open libibverbs.so[.1]
+nid004028:1240974:1240974 [3] NCCL INFO transport/net_ib/init.cc:396 -> 3
+nid004028:1240974:1240974 [3] NCCL INFO Failed to initialize NET plugin IB
+nid004028:1240974:1240974 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to hsn
+nid004028:1240974:1240974 [3] NCCL INFO NET/Socket : Using [0]hsn0:10.249.26.245<0> [1]hsn0:chn:128.55.67.78<0> [2]hsn1:10.249.26.246<0> [3]hsn2:10.249.33.95<0> [4]hsn3:10.249.32.95<0>
+nid004028:1240974:1240974 [3] NCCL INFO Initialized NET plugin Socket
+nid004028:1240974:1240974 [3] NCCL INFO Assigned NET plugin Socket to comm
+nid004028:1240974:1240974 [3] NCCL INFO GIN/Plugin: Could not find: libnccl-gin.so
+
+[2026-11-28 21:52:05] nid004028:1240974:1240974 [3] misc/ibvwrap.cc:173 NCCL WARN lib wrapper not initialized.
+nid004028:1240974:1240974 [3] NCCL INFO transport/net_ib/gdr.cc:56 -> 3
+nid004028:1240974:1240974 [3] NCCL INFO Failed to initialize any GIN plugin
+nid004028:1240974:1240974 [3] NCCL INFO Using network Socket
+nid004028:1240974:1240974 [3] NCCL INFO [Rank 3] ncclCommInitRankConfig comm 0x5589267b3730 rank 3 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0x135d1ecb86032bed - Init START
+nid004028:1240974:1240974 [3] NCCL INFO RAS client listening socket at ::1<28028>
+nid004028:1240974:1240974 [3] NCCL INFO Bootstrap timings total 0.221202 (create 0.000046, send 0.000151, recv 0.219522, ring 0.000942, delay 0.000001)
+nid004028:1240974:1240974 [3] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 3 is empty, ignoring. (GPU affinity = 0-15,64-79 ; CPU affinity = 48-55,112-119).
+nid004028:1240974:1240974 [3] NCCL INFO NVLS multicast support is not available on dev 3 (NVLS_NCHANNELS 0)
+nid004028:1240974:1240974 [3] NCCL INFO comm 0x5589267b3730 rank 3 nRanks 8 nNodes 2 localRanks 4 localRank 3 MNNVL 0
+nid004028:1240974:1240974 [3] NCCL INFO Trees [0] 2/-1/-1->3->0 [1] 1/7/-1->3->-1 [2] -1/-1/-1->3->1 [3] 0/-1/-1->3->2 [4] 2/-1/-1->3->0 [5] 1/-1/-1->3->7 [6] -1/-1/-1->3->1 [7] 0/-1/-1->3->2
+nid004028:1240974:1240974 [3] NCCL INFO P2P Chunksize set to 131072
+nid004028:1240974:1240974 [3] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+nid004028:1240974:1240974 [3] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+nid004028:1240974:1241049 [0] NCCL INFO [Proxy Service] Device 3 CPU core 118
+nid004028:1240974:1241055 [0] NCCL INFO [Proxy Service UDS] Device 3 CPU core 55
+nid004028:1240974:1240974 [3] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+nid004028:1240974:1240974 [3] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+nid004028:1240974:1240974 [3] NCCL INFO 8 coll channels, 8 collnet channels, 0 nvls channels, 8 p2p channels, 2 p2p channels per peer
+nid004028:1240974:1240974 [3] NCCL INFO Symmetric VA size=40GB
+nid004028:1240974:1240974 [3] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, globalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004028:1240974:1240974 [3] NCCL INFO ncclCommInitRankConfig comm 0x5589267b3730 rank 3 nranks 8 cudaDev 3 nvmlDev 3 busId c1000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004028:1240974:1240974 [3] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 8 total 0.49 (kernels 0.12, alloc 0.08, bootstrap 0.22, allgathers 0.00, topo 0.03, graphs 0.01, connections 0.02, rest 0.01)
+nid004028:1240974:1241059 [0] NCCL INFO [Proxy Progress] Device 3 CPU core 48
+/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+nid004028:1240972:1240972 [0] NCCL INFO Symmetric memory is not supported. cuMemEnable 1, glworld_size 8 | backend nccl | device cuda:0
+  size MB   time ms   alg GB/s   bus GB/s
+      1.0     0.509       1.96       3.44
+      4.0     1.309       3.06       5.35
+      8.9     2.403       3.70       6.48
+     16.0     6.007       2.66       4.66
+     44.7    13.783       3.24       5.68
+     64.0    17.192       3.72       6.51
+    128.0    35.744       3.58       6.27
+    256.0    94.661       2.70       4.73
+
+peak algorithmic bandwidth 3.72 GB/s
+peak bus bandwidth         6.51 GB/s
+wrote nccl_inter_debug.json
+
+Use this to predict communication time per step:
+    comm_s = 2*(N-1)/N * gradient_bytes / (algbw * 1e9)
+MobileNetV2 gradient 8.9 MB, ResNet-18 gradient 44.7 MB (fp32)
+nid004028:1240971:1240971 [2] NCCL INFO Channel 03/0 : 2[2] -> 3[3] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 04/0 : 2[2] -> 3[3] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 07/0 : 2[2] -> 3[3] via P2P/CUMEM/read
+nid004028:1240971:1241057 [0] NCCL INFO [Proxy Progress] Device 2 CPU core 99
+nid004028:1240971:1240971 [2] NCCL INFO Channel 02/0 : 6[2] -> 2[2] [receive] via NET/Socket/2
+nid004028:1240971:1240971 [2] NCCL INFO Channel 06/0 : 6[2] -> 2[2] [receive] via NET/Socket/2
+nid004028:1240971:1240971 [2] NCCL INFO Channel 02/0 : 2[2] -> 6[2] [send] via NET/Socket/2
+nid004028:1240971:1240971 [2] NCCL INFO Channel 06/0 : 2[2] -> 6[2] [send] via NET/Socket/2
+nid004028:1240971:1240971 [2] NCCL INFO Channel 01/0 : 2[2] -> 0[0] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 02/0 : 2[2] -> 0[0] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 05/0 : 2[2] -> 0[0] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 06/0 : 2[2] -> 0[0] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 00/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 03/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 04/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 07/0 : 2[2] -> 1[1] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Connected all trees
+nid004028:1240971:1240971 [2] NCCL INFO Channel 01/0 : 2[2] -> 3[3] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 05/0 : 2[2] -> 3[3] via P2P/CUMEM/read
+nid004028:1240971:1240971 [2] NCCL INFO Channel 03/0 : 2[2] -> 6[2] [send] via NET/Socket/2
+nid004028:1240971:1240971 [2] NCCL INFO Channel 07/0 : 2[2] -> 6[2] [send] via NET/Socket/2
+nid004028:1240971:1240971 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004028:1240971:1240971 [2] NCCL INFO comm 0x55641a73e820 rank 2 nranks 8 cudaDev 2 busId 82000 - Destroy COMPLETE
+nid004028:1240973:1240973 [1] NCCL INFO Channel 03/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 04/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 07/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 01/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 02/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 05/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 06/0 : 1[1] -> 3[3] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 03/0 : 5[1] -> 1[1] [receive] via NET/Socket/3
+nid004028:1240973:1240973 [1] NCCL INFO Channel 07/0 : 5[1] -> 1[1] [receive] via NET/Socket/3
+nid004028:1240973:1240973 [1] NCCL INFO Channel 03/0 : 1[1] -> 5[1] [send] via NET/Socket/3
+nid004028:1240973:1241056 [0] NCCL INFO [Proxy Progress] Device 1 CPU core 82
+nid004028:1240973:1240973 [1] NCCL INFO Channel 07/0 : 1[1] -> 5[1] [send] via NET/Socket/3
+nid004028:1240973:1240973 [1] NCCL INFO Channel 01/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 02/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 05/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 06/0 : 1[1] -> 0[0] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Connected all trees
+nid004028:1240973:1240973 [1] NCCL INFO Channel 01/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 05/0 : 1[1] -> 2[2] via P2P/CUMEM/read
+nid004028:1240973:1240973 [1] NCCL INFO Channel 01/0 : 5[1] -> 1[1] [receive] via NET/Socket/3
+nid004028:1240973:1240973 [1] NCCL INFO Channel 05/0 : 5[1] -> 1[1] [receive] via NET/Socket/3
+nid004028:1240973:1240973 [1] NCCL INFO Channel 00/0 : 1[1] -> 5[1] [send] via NET/Socket/3
+nid004028:1240973:1240973 [1] NCCL INFO Channel 04/0 : 1[1] -> 5[1] [send] via NET/Socket/3
+nid004028:1240973:1240973 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004028:1240973:1240973 [1] NCCL INFO comm 0x55652bae05b0 rank 1 nranks 8 cudaDev 1 busId 41000 - Destroy COMPLETE
+nid004028:1240973:1240973 [1] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+nid004028:1240971:1240971 [2] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+nid004028:1240974:1240974 [3] NCCL INFO Channel 01/0 : 7[3] -> 3[3] [receive] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 05/0 : 7[3] -> 3[3] [receive] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 01/0 : 3[3] -> 7[3] [send] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 05/0 : 3[3] -> 7[3] [send] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 00/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 03/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 04/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 07/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 01/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 02/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 05/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 06/0 : 3[3] -> 1[1] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 00/0 : 3[3] -> 2[2] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 03/0 : 3[3] -> 2[2] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 04/0 : 3[3] -> 2[2] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 07/0 : 3[3] -> 2[2] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Connected all trees
+nid004028:1240974:1240974 [3] NCCL INFO Channel 03/0 : 7[3] -> 3[3] [receive] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 07/0 : 7[3] -> 3[3] [receive] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 02/0 : 3[3] -> 7[3] [send] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 06/0 : 3[3] -> 7[3] [send] via NET/Socket/0
+nid004028:1240974:1240974 [3] NCCL INFO Channel 01/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Channel 05/0 : 3[3] -> 0[0] via P2P/CUMEM/read
+nid004028:1240974:1240974 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004028:1240974:1240974 [3] NCCL INFO comm 0x5589267b3730 rank 3 nranks 8 cudaDev 3 busId c1000 - Destroy COMPLETE
+nid004028:1240974:1240974 [3] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+nid004029:1232624:1232624 [0] NCCL INFO Channel 02/0 : 4[0] -> 5[1] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 05/0 : 4[0] -> 5[1] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 06/0 : 4[0] -> 5[1] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 01/0 : 4[0] -> 6[2] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 02/0 : 4[0] -> 6[2] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 05/0 : 4[0] -> 6[2] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 06/0 : 4[0] -> 6[2] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 00/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 03/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 04/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 07/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+nid004029:1232624:1232708 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 70
+nid004029:1232624:1232624 [0] NCCL INFO Channel 00/0 : 0[0] -> 4[0] [receive] via NET/Socket/4
+nid004029:1232624:1232624 [0] NCCL INFO Channel 04/0 : 0[0] -> 4[0] [receive] via NET/Socket/4
+nid004029:1232624:1232624 [0] NCCL INFO Channel 00/0 : 4[0] -> 0[0] [send] via NET/Socket/4
+nid004029:1232624:1232624 [0] NCCL INFO Channel 04/0 : 4[0] -> 0[0] [send] via NET/Socket/4
+nid004029:1232624:1232624 [0] NCCL INFO Connected all trees
+nid004029:1232624:1232624 [0] NCCL INFO Channel 03/0 : 4[0] -> 5[1] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 07/0 : 4[0] -> 5[1] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 01/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 05/0 : 4[0] -> 7[3] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO Channel 01/0 : 0[0] -> 4[0] [receive] via NET/Socket/4
+nid004029:1232624:1232624 [0] NCCL INFO Channel 05/0 : 0[0] -> 4[0] [receive] via NET/Socket/4
+nid004029:1232624:1232624 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004029:1232624:1232624 [0] NCCL INFO comm 0x55c001934660 rank 4 nranks 8 cudaDev 0 busId 3000 - Destroy COMPLETE
+nid004029:1232626:1232626 [2] NCCL INFO Channel 03/0 : 6[2] -> 7[3] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 04/0 : 6[2] -> 7[3] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 07/0 : 6[2] -> 7[3] via P2P/CUMEM/read
+nid004029:1232626:1232705 [0] NCCL INFO [Proxy Progress] Device 2 CPU core 32
+nid004029:1232626:1232626 [2] NCCL INFO Channel 02/0 : 2[2] -> 6[2] [receive] via NET/Socket/2
+nid004029:1232626:1232626 [2] NCCL INFO Channel 06/0 : 2[2] -> 6[2] [receive] via NET/Socket/2
+nid004029:1232626:1232626 [2] NCCL INFO Channel 02/0 : 6[2] -> 2[2] [send] via NET/Socket/2
+nid004029:1232626:1232626 [2] NCCL INFO Channel 06/0 : 6[2] -> 2[2] [send] via NET/Socket/2
+nid004029:1232626:1232626 [2] NCCL INFO Channel 01/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 02/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 05/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 06/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 00/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 03/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 04/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 07/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Connected all trees
+nid004029:1232626:1232626 [2] NCCL INFO Channel 03/0 : 2[2] -> 6[2] [receive] via NET/Socket/2
+nid004029:1232626:1232626 [2] NCCL INFO Channel 07/0 : 2[2] -> 6[2] [receive] via NET/Socket/2
+nid004029:1232626:1232626 [2] NCCL INFO Channel 03/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 07/0 : 6[2] -> 4[0] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 01/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Channel 05/0 : 6[2] -> 5[1] via P2P/CUMEM/read
+nid004029:1232626:1232626 [2] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004029:1232626:1232626 [2] NCCL INFO comm 0x561035ba8730 rank 6 nranks 8 cudaDev 2 busId 82000 - Destroy COMPLETE
+nid004029:1232627:1232627 [1] NCCL INFO Channel 03/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 04/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 07/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 01/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 02/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 05/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 06/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+nid004029:1232627:1232706 [0] NCCL INFO [Proxy Progress] Device 1 CPU core 83
+nid004029:1232627:1232627 [1] NCCL INFO Channel 03/0 : 1[1] -> 5[1] [receive] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Channel 07/0 : 1[1] -> 5[1] [receive] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Channel 03/0 : 5[1] -> 1[1] [send] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Channel 07/0 : 5[1] -> 1[1] [send] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Channel 01/0 : 5[1] -> 4[0] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 02/0 : 5[1] -> 4[0] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 05/0 : 5[1] -> 4[0] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 06/0 : 5[1] -> 4[0] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Connected all trees
+nid004029:1232627:1232627 [1] NCCL INFO Channel 02/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 06/0 : 5[1] -> 6[2] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 03/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 07/0 : 5[1] -> 7[3] via P2P/CUMEM/read
+nid004029:1232627:1232627 [1] NCCL INFO Channel 00/0 : 1[1] -> 5[1] [receive] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Channel 04/0 : 1[1] -> 5[1] [receive] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Channel 01/0 : 5[1] -> 1[1] [send] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Channel 05/0 : 5[1] -> 1[1] [send] via NET/Socket/3
+nid004029:1232627:1232627 [1] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004029:1232627:1232627 [1] NCCL INFO comm 0x55ed505f4ae0 rank 5 nranks 8 cudaDev 1 busId 41000 - Destroy COMPLETE
+nid004029:1232625:1232625 [3] NCCL INFO Channel 01/0 : 3[3] -> 7[3] [receive] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 05/0 : 3[3] -> 7[3] [receive] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 01/0 : 7[3] -> 3[3] [send] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 05/0 : 7[3] -> 3[3] [send] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 00/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 03/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 04/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 07/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 01/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 02/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 05/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 06/0 : 7[3] -> 5[1] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 00/0 : 7[3] -> 6[2] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 03/0 : 7[3] -> 6[2] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 04/0 : 7[3] -> 6[2] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 07/0 : 7[3] -> 6[2] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Connected all trees
+nid004029:1232625:1232625 [3] NCCL INFO Channel 02/0 : 3[3] -> 7[3] [receive] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 06/0 : 3[3] -> 7[3] [receive] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 03/0 : 7[3] -> 3[3] [send] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 07/0 : 7[3] -> 3[3] [send] via NET/Socket/0
+nid004029:1232625:1232625 [3] NCCL INFO Channel 02/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 06/0 : 7[3] -> 4[0] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 01/0 : 7[3] -> 6[2] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Channel 05/0 : 7[3] -> 6[2] via P2P/CUMEM/read
+nid004029:1232625:1232625 [3] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004029:1232625:1232625 [3] NCCL INFO comm 0x557542b77a50 rank 7 nranks 8 cudaDev 3 busId c1000 - Destroy COMPLETE
+obalGinSupport 0, globalNicFused 0 cuMemGdrSupport 1
+nid004028:1240972:1240972 [0] NCCL INFO CC Off, workFifoBytes 1048576
+nid004028:1240972:1240972 [0] NCCL INFO ncclCommInitRankConfig comm 0x56510a9c8180 rank 0 nranks 8 cudaDev 0 nvmlDev 0 busId 3000 commId 0x135d1ecb86032bed - Init COMPLETE
+nid004028:1240972:1240972 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 8 total 0.52 (kernels 0.14, alloc 0.09, bootstrap 0.22, allgathers 0.00, topo 0.03, graphs 0.01, connections 0.02, rest 0.01)
+nid004028:1240972:1240972 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 02/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 05/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 06/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 01/0 : 0[0] -> 2[2] via P2P/CUMEM/read
+nid004029:1232624:1232624 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+nid004028:1240972:1240972 [0] NCCL INFO Channel 02/0 : 0[0] -> 2[2] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 05/0 : 0[0] -> 2[2] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 06/0 : 0[0] -> 2[2] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 00/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 03/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 04/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 07/0 : 0[0] -> 3[3] via P2P/CUMEM/read
+nid004028:1240972:1241058 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 0
+nid004028:1240972:1240972 [0] NCCL INFO Channel 00/0 : 4[0] -> 0[0] [receive] via NET/Socket/4
+nid004028:1240972:1240972 [0] NCCL INFO Channel 04/0 : 4[0] -> 0[0] [receive] via NET/Socket/4
+nid004028:1240972:1240972 [0] NCCL INFO Channel 00/0 : 0[0] -> 4[0] [send] via NET/Socket/4
+nid004029:1232627:1232627 [1] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+nid004028:1240972:1240972 [0] NCCL INFO Channel 04/0 : 0[0] -> 4[0] [send] via NET/Socket/4
+nid004028:1240972:1240972 [0] NCCL INFO Connected all trees
+nid004028:1240972:1240972 [0] NCCL INFO Channel 03/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 07/0 : 0[0] -> 1[1] via P2P/CUMEM/read
+nid004028:1240972:1240972 [0] NCCL INFO Channel 01/0 : 0[0] -> 4[0] [send] via NET/Socket/4
+nid004028:1240972:1240972 [0] NCCL INFO Channel 05/0 : 0[0] -> 4[0] [send] via NET/Socket/4
+nid004028:1240972:1240972 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+nid004028:1240972:1240972 [0] NCCL INFO comm 0x56510a9c8180 rank 0 nranks 8 cudaDev 0 busId 3000 - Destroy COMPLETE
+nid004029:1232626:1232626 [2] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+nid004029:1232625:1232625 [3] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+nid004028:1240972:1240972 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault

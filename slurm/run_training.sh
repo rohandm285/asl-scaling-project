@@ -32,7 +32,7 @@ TAG=${TAG:-run}
 DATA_ROOT=${DATA_ROOT:-$SCRATCH/asl/asl_alphabet_train/asl_alphabet_train}
 EXTRA=${EXTRA:-}
 
-module load python/3.12-26.1.0
+
 source "$SCRATCH/perlmutter-class/dist_dl/bin/activate"
 
 OUT="out-${TAG}-${MODEL}-${NGPU}gpu-b${PER_GPU_BATCH}"

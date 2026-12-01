@@ -1,0 +1,157 @@
+model mobilenet_v2: 2.26M parameters, gradient size 9.0 MB in fp32
+world_size 2 | per-GPU batch 512 | global batch 1024
+optimizer adamw | input pipeline CPU DataLoader
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+[rank0]:[W1128 21:47:20.035698300 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 308281344 bytes (free: 300220416, total: 42404806656).
+[rank1]:[W1128 21:47:20.035600751 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 308281344 bytes (free: 300220416, total: 42404806656).
+[rank0]:[W1128 21:47:22.248097432 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 232783872 bytes (free: 44367872, total: 42404806656).
+[rank1]:[W1128 21:47:22.347838883 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 232783872 bytes (free: 42270720, total: 42404806656).
+[rank0]:[W1128 21:47:22.420050892 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 130023424 bytes (free: 42270720, total: 42404806656).
+[rank0]:[W1128 21:47:22.428773023 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 174063616 bytes (free: 10813440, total: 42404806656).
+[rank0]:[W1128 21:47:22.516378324 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 232783872 bytes (free: 226820096, total: 42404806656).
+[rank1]:[W1128 21:47:22.519052780 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 130023424 bytes (free: 40173568, total: 42404806656).
+[rank1]:[W1128 21:47:22.528684371 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 174063616 bytes (free: 8716288, total: 42404806656).
+[rank1]:[W1128 21:47:22.544067654 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 232783872 bytes (free: 224722944, total: 42404806656).
+[rank0]:[W1128 21:47:22.833732322 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 130023424 bytes (free: 63242240, total: 42404806656).
+[rank1]:[W1128 21:47:22.835540061 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 130023424 bytes (free: 61145088, total: 42404806656).
+[rank0]:[W1128 21:47:22.969189616 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 130023424 bytes (free: 35979264, total: 42404806656).
+[rank0]:[W1128 21:47:22.972820654 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 130023424 bytes (free: 35979264, total: 42404806656).
+[rank1]:[W1128 21:47:22.972833699 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 130023424 bytes (free: 33882112, total: 42404806656).
+[rank1]:[W1128 21:47:22.973424462 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 130023424 bytes (free: 33882112, total: 42404806656).
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 640, in <module>
+[rank1]:     main()
+[rank1]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 471, in main
+[rank1]:     res = run_timed(model, train_loader, opt, crit, device, amp_dtype,
+[rank1]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 228, in run_timed
+[rank1]:     one_step()
+[rank1]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 217, in one_step
+[rank1]:     loss = crit(model(x), y)
+[rank1]:                 ^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/parallel/distributed.py", line 1890, in forward
+[rank1]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank1]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/parallel/distributed.py", line 1715, in _run_ddp_forward
+[rank1]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torchvision/models/mobilenetv2.py", line 174, in forward
+[rank1]:     return self._forward_impl(x)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torchvision/models/mobilenetv2.py", line 166, in _forward_impl
+[rank1]:     x = self.features(x)
+[rank1]:         ^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+[rank1]:     input = module(input)
+[rank1]:             ^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+[rank1]:     input = module(input)
+[rank1]:             ^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/activation.py", line 294, in forward
+[rank1]:     return F.hardtanh(input, self.min_val, self.max_val, self.inplace)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/functional.py", line 1831, in hardtanh
+[rank1]:     result = torch._C._nn.hardtanh_(input, min_val, max_val)
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 124.00 MiB. GPU 1 has a total capacity of 39.49 GiB of which 32.31 MiB is free. Including non-PyTorch memory, this process has 39.44 GiB memory in use. Of the allocated memory 37.36 GiB is allocated by PyTorch, and 1.30 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 640, in <module>
+[rank0]:     main()
+[rank0]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 471, in main
+[rank0]:     res = run_timed(model, train_loader, opt, crit, device, amp_dtype,
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 228, in run_timed
+[rank0]:     one_step()
+[rank0]:   File "/pscratch/sd/r/rohanm/asl/repo/train_asl.py", line 217, in one_step
+[rank0]:     loss = crit(model(x), y)
+[rank0]:                 ^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/parallel/distributed.py", line 1890, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/parallel/distributed.py", line 1715, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torchvision/models/mobilenetv2.py", line 174, in forward
+[rank0]:     return self._forward_impl(x)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torchvision/models/mobilenetv2.py", line 166, in _forward_impl
+[rank0]:     x = self.features(x)
+[rank0]:         ^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+[rank0]:     input = module(input)
+[rank0]:             ^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/container.py", line 253, in forward
+[rank0]:     input = module(input)
+[rank0]:             ^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/modules/activation.py", line 294, in forward
+[rank0]:     return F.hardtanh(input, self.min_val, self.max_val, self.inplace)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/nn/functional.py", line 1831, in hardtanh
+[rank0]:     result = torch._C._nn.hardtanh_(input, min_val, max_val)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 124.00 MiB. GPU 0 has a total capacity of 39.49 GiB of which 34.31 MiB is free. Including non-PyTorch memory, this process has 39.44 GiB memory in use. Of the allocated memory 37.36 GiB is allocated by PyTorch, and 1.30 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[rank0]:[W1128 21:47:27.436194979 ProcessGroupNCCL.cpp:1624] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+srun: error: nid001092: tasks 0-1: Exited with exit code 1
+srun: Terminating StepId=62201620.0

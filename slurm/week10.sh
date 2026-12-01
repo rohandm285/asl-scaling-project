@@ -39,7 +39,7 @@ submit_baseline() {   # submit_baseline <model>
         --gpus-per-node=1 --cpus-per-task=32 --time=01:30:00 \
         --job-name="asl-baseline-${model}" \
         --output="logs/slurm-baseline-${model}-%j.out" \
-        --wrap="module load python/3.12-26.1.0 && \
+        --wrap="\
 source \$SCRATCH/perlmutter-class/dist_dl/bin/activate && \
 srun -n 1 --cpus-per-task 32 --gpus-per-node 1 ./run_ddp.sh train_asl.py \
   --splits_dir $SPLITS --data_root '$DATA_ROOT' --model $model \
@@ -60,7 +60,7 @@ submit_weak() {       # submit_weak <model> <ngpu>
         --gpus-per-node="$gpn" --cpus-per-task=32 --time=00:30:00 \
         --job-name="asl-weak-${model}-${ngpu}" \
         --output="logs/slurm-weak-${model}-${ngpu}-%j.out" \
-        --wrap="module load python/3.12-26.1.0 && \
+        --wrap="\
 source \$SCRATCH/perlmutter-class/dist_dl/bin/activate && \
 srun -n $ngpu --cpus-per-task 32 --gpus-per-node $gpn ./run_ddp.sh train_asl.py \
   --splits_dir $SPLITS --data_root '$DATA_ROOT' --model $model \
