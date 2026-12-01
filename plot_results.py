@@ -28,6 +28,7 @@ import csv
 import glob
 import json
 import os
+import statistics
 from collections import defaultdict
 
 import matplotlib
@@ -66,6 +67,37 @@ def load_runs(runs_dir):
         h["_dir"] = os.path.dirname(path)
         runs.append(h)
     return runs
+
+
+def collapse_repeats(runs):
+    """Fold repeats of the same configuration into one point.
+
+    Each sweep point was measured several times so the run-to-run spread is
+    visible. Plotting every repeat puts three points at the same x and makes
+    the line zigzag between them instead of showing the trend, so we keep the
+    median throughput per configuration and carry the spread for the table.
+    Runs without a throughput number (the accuracy baselines) pass through.
+    """
+    buckets = defaultdict(list)
+    passthrough = []
+    for r in runs:
+        if r.get("median_img_s"):
+            buckets[(r["_model"], r["_mode"], r["_ws"], r["_gb"])].append(r)
+        else:
+            passthrough.append(r)
+
+    out = list(passthrough)
+    for rs in buckets.values():
+        vals = sorted(r["median_img_s"] for r in rs)
+        med = statistics.median(vals)
+        # Carry forward the repeat closest to the median so every other field
+        # on the point stays internally consistent with a real run.
+        rep = dict(min(rs, key=lambda r: abs(r["median_img_s"] - med)))
+        rep["median_img_s"] = med
+        rep["_n_repeats"] = len(rs)
+        rep["_spread_pct"] = (vals[-1] - vals[0]) / med * 100.0 if med else 0.0
+        out.append(rep)
+    return out
 
 
 def group(runs, key):
@@ -245,7 +277,8 @@ def fig_predicted(runs, bw, out):
 
 def write_csv(runs, path):
     cols = ["model", "mode", "gpus", "per_gpu_batch", "global_batch", "lr",
-            "median_img_s", "speedup", "efficiency_pct", "best_val_acc",
+            "median_img_s", "repeats", "spread_pct", "speedup",
+            "efficiency_pct", "best_val_acc",
             "time_to_target_s", "total_time_s", "epochs", "dir"]
     base = {}
     for r in runs:
@@ -262,6 +295,7 @@ def write_csv(runs, path):
             w.writerow([
                 r["_model"], r["_mode"], r["_ws"], a.get("batch_size", ""),
                 r["_gb"], a.get("lr", ""), round(ips, 1),
+                r.get("_n_repeats", 1), round(r.get("_spread_pct", 0.0), 1),
                 round(sp, 3) if b else "", round(eff, 1) if b else "",
                 round(r.get("best_val_acc", 0), 4),
                 round(r.get("time_to_target_s") or -1, 1),
@@ -279,7 +313,7 @@ def main():
                     help="Output of nccl_bench.py, enables the prediction plot")
     args = ap.parse_args()
 
-    runs = load_runs(args.runs_dir)
+    runs = collapse_repeats(load_runs(args.runs_dir))
     if not runs:
         raise SystemExit(f"no history.json found under {args.runs_dir}")
     print(f"found {len(runs)} runs:")
