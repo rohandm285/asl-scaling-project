@@ -4,7 +4,8 @@ Which logs back which figure, and which are superseded.
 
 ## Current results
 
-**Weak scaling, 1–64 GPUs** (`weakBIG_*.log`) — 256 images per GPU held fixed.
+**Weak scaling, 1–64 GPUs** (`asl-weakBIG-*.log`, with the Slurm job output in
+the matching `slurm-asl-weakBIG-*.out`) — 256 images per GPU held fixed.
 Measured 1 Dec in a single session: 1–16 GPUs once, 32 and 64 GPUs three times
 each, medians plotted. Backs `figures/fig_weak_limit.png`.
 
