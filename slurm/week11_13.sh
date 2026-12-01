@@ -23,7 +23,7 @@ run() {  # run <jobname> <ngpu> <time> <python args...>
         --qos="$(qos_for "$ngpu")" --constraint=gpu --account="$ACCOUNT" \
         --gpus-per-node="$gpn" --cpus-per-task=32 --time="$tlim" \
         --job-name="$name" --output="logs/slurm-${name}-%j.out" \
-        --wrap="\
+        --wrap="module load python/3.13-26.11.0 && \
 source \$SCRATCH/perlmutter-class/dist_dl/bin/activate && \
 srun -n $ngpu --cpus-per-task 32 --gpus-per-node $gpn ./run_ddp.sh $* \
   2>&1 | tee logs/${name}.log"

@@ -1,0 +1,44 @@
+0.9%1.8%2.8%3.7%4.6%5.5%6.5%7.4%8.3%9.2%10.1%11.1%12.0%12.9%13.8%14.8%15.7%16.6%17.5%18.4%19.4%20.3%21.2%22.1%23.1%24.0%24.9%25.8%26.7%27.7%28.6%29.5%30.4%31.4%32.3%33.2%34.1%35.0%36.0%36.9%37.8%38.7%39.7%40.6%41.5%42.4%43.3%44.3%45.2%46.1%47.0%48.0%48.9%49.8%50.7%51.6%52.6%53.5%54.4%55.3%56.3%57.2%58.1%59.0%59.9%60.9%61.8%62.7%63.6%64.6%65.5%66.4%67.3%68.2%69.2%70.1%71.0%71.9%72.9%73.8%74.7%75.6%76.5%77.5%78.4%79.3%80.2%81.2%82.1%83.0%83.9%84.8%85.8%86.7%87.6%88.5%89.5%90.4%91.3%92.2%93.1%94.1%95.0%95.9%96.8%97.8%98.7%99.6%100.0%
+Downloading: "https://download.pytorch.org/models/mobilenet_v2-b0353104.pth" to /global/homes/p/pvg17/.cache/torch/hub/checkpoints/mobilenet_v2-b0353104.pth
+profiling mobilenet_v2 | world_size 1 | per-GPU batch 256 | precision fp32
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+
+====================================================================
+wall-clock mean step time :   209.10 ms
+  of which waiting on data:    10.79 ms (5.2%)
+
+profiler event time, bucketed:
+  compute          11.423 s    98.2%
+  data              0.207 s     1.8%
+  communication     0.000 s     0.0%
+====================================================================
+
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                             aten::convolution_backward         1.51%      59.948ms         2.56%     102.095ms      98.168us        1.259s        32.04%        1.259s       1.210ms          1040  
+                        aten::cudnn_batch_norm_backward         0.60%      23.904ms         1.31%      52.077ms      50.074us     967.252ms        24.62%     967.252ms     930.050us          1040  
+                                 aten::cudnn_batch_norm         0.92%      36.584ms         1.88%      75.036ms      72.150us     560.837ms        14.27%     560.837ms     539.266us          1040  
+void cudnn::bn_bw_1C11_kernel_new<float, float, floa...         0.00%       0.000us         0.00%       0.000us       0.000us     475.611ms        12.11%     475.611ms       5.945ms            80  
+void at::native::(anonymous namespace)::conv_depthwi...         0.00%       0.000us         0.00%       0.000us       0.000us     361.420ms         9.20%     361.420ms       1.063ms           340  
+                                            aten::copy_         0.15%       6.147ms         0.52%      20.844ms      28.168us     311.569ms         7.93%     311.569ms     421.039us           740  
+void cudnn::bn_fw_tr_1C11_kernel_NCHW<float, float, ...         0.00%       0.000us         0.00%       0.000us       0.000us     276.016ms         7.03%     276.016ms       3.450ms            80  
+void at::native::(anonymous namespace)::conv_depthwi...         0.00%       0.000us         0.00%       0.000us       0.000us     274.772ms         6.99%     274.772ms       3.435ms            80  
+                                aten::hardtanh_backward         0.20%       7.848ms         0.49%      19.364ms      27.663us     271.735ms         6.92%     271.735ms     388.193us           700  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     271.735ms         6.92%     271.735ms     388.193us           700  
+void cudnn::bn_bw_1C11_kernel_new<float, float, floa...         0.00%       0.000us         0.00%       0.000us       0.000us     268.357ms         6.83%     268.357ms     319.473us           840  
+void at::native::(anonymous namespace)::conv_depthwi...         0.00%       0.000us         0.00%       0.000us       0.000us     250.732ms         6.38%     250.732ms     964.352us           260  
+void cudnn::bn_bw_1C11_kernel_new<float, float, floa...         0.00%       0.000us         0.00%       0.000us       0.000us     223.284ms         5.68%     223.284ms       1.861ms           120  
+                                            aten::clamp         0.16%       6.391ms         0.32%      12.706ms      18.152us     185.159ms         4.71%     185.159ms     264.513us           700  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us     185.159ms         4.71%     185.159ms     264.513us           700  
+                                aten::_conv_depthwise2d         0.08%       3.074ms         0.27%      10.623ms      31.245us     180.520ms         4.59%     180.520ms     530.941us           340  
+void at::native::(anonymous namespace)::conv_depthwi...         0.00%       0.000us         0.00%       0.000us       0.000us     180.520ms         4.59%     180.520ms     530.941us           340  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us     178.582ms         4.55%     178.582ms     255.118us           700  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 3.982s
+Self CUDA time total: 3.929s
+
+
+wrote prof-cpu-mobilenet_v2-1gpu/breakdown.json and trace.json
+Open trace.json at chrome://tracing to see the timeline.

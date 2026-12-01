@@ -1,0 +1,67 @@
+CUDA ready: NVIDIA A100-SXM4-80GB
+CUDA ready: NVIDIA A100-SXM4-80GB
+CUDA ready: NVIDIA A100-SXM4-80GB
+CUDA ready: NVIDIA A100-SXM4-80GB
+CASE 2 {"model": "mobilenet_v2", "pipeline": "cpu", "precision": "fp32", "bucket_mb": 25, "repeat": 3} STEPS 300
+model mobilenet_v2: 2.26M parameters, gradient size 9.0 MB in fp32
+world_size 4 | per-GPU batch 256 | global batch 1024
+optimizer adamw | input pipeline CPU DataLoader
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+timing: 300 steps
+  step 100/300  2644.0 img/s
+  step 200/300  2626.4 img/s
+  step 300/300  2658.8 img/s
+
+======================================================================
+model            mobilenet_v2
+GPUs             4
+per-GPU batch    256
+global batch     1024
+THROUGHPUT       2658.5 img/s
+median step      183.10 ms (p90 1308.93 ms)
+peak GPU memory  20.25 GB
+GPU utilization  49.8% mean, 54% median (230 samples)
+======================================================================
+RESULT_TIMED model=mobilenet_v2 world_size=4 per_gpu_batch=256 global_batch=1024 throughput_img_s=2658.5 median_step_ms=183.10 peak_mem_GB=20.25 gpu_util_pct=49.8
+Measured training accumulated: 115.6s / 420.0s
+CASE 2 {"model": "mobilenet_v2", "pipeline": "cpu", "precision": "fp32", "bucket_mb": 25, "repeat": 3} STEPS 949
+model mobilenet_v2: 2.26M parameters, gradient size 9.0 MB in fp32
+world_size 4 | per-GPU batch 256 | global batch 1024
+optimizer adamw | input pipeline CPU DataLoader
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+timing: 949 steps
+  step 100/949  2823.5 img/s
+  step 200/949  2809.5 img/s
+  step 300/949  2820.5 img/s
+  step 400/949  2844.5 img/s
+  step 500/949  2821.9 img/s
+  step 600/949  2833.2 img/s
+  step 700/949  2812.8 img/s
+  step 800/949  2821.9 img/s
+  step 900/949  2816.9 img/s
+
+======================================================================
+model            mobilenet_v2
+GPUs             4
+per-GPU batch    256
+global batch     1024
+THROUGHPUT       2831.0 img/s
+median step      183.14 ms (p90 1205.56 ms)
+peak GPU memory  20.25 GB
+GPU utilization  76.8% mean, 100% median (682 samples)
+======================================================================
+RESULT_TIMED model=mobilenet_v2 world_size=4 per_gpu_batch=256 global_batch=1024 throughput_img_s=2831.0 median_step_ms=183.14 peak_mem_GB=20.25 gpu_util_pct=76.8
+Measured training accumulated: 458.8s / 420.0s
+EXTENSION_COMPLETE {"model": "mobilenet_v2", "pipeline": "cpu", "precision": "fp32", "bucket_mb": 25, "repeat": 3, "case_index": 2, "gpus": 4, "array_job_id": "62258427", "code_commit": "4f052a6ee0193e29add438a9014d259efb9bd2e6", "minimum_measured_seconds": 420.0, "measured_seconds": 458.8161361217499, "images_processed": 1278976, "throughput_img_s": 2787.5567123921187, "gpu_util_pct": 70.02083333333333, "gpu_util_samples": 912, "peak_mem_GB": 20.247480832, "process_elapsed_s": 533.039880139986, "outside_timed_region_s": 74.22374401823618, "measured_gpu_hours": 0.5097957068019443, "windows": ["window_01", "window_02"]}

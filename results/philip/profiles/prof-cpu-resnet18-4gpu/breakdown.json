@@ -1,0 +1,22 @@
+{
+  "model": "resnet18",
+  "world_size": 4,
+  "per_gpu_batch": 256,
+  "precision": "fp32",
+  "bucket_mb": 25,
+  "workers": 8,
+  "steps": 20,
+  "mean_step_ms": 212.653594504809,
+  "mean_data_wait_ms": 71.56652740086429,
+  "data_wait_fraction": 0.3365404077345416,
+  "profiler_bucket_seconds": {
+    "compute": 6.122852171000008,
+    "communication": 2.435839376999999,
+    "data": 1.423647911000001
+  },
+  "profiler_bucket_fraction": {
+    "compute": 0.6133684589817958,
+    "communication": 0.24401488118137107,
+    "data": 0.14261665983683314
+  }
+}

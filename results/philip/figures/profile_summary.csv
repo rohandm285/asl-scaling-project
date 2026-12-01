@@ -1,0 +1,5 @@
+model,gpus,pipeline,per_gpu_batch,precision,workers,bucket_mb,mean_step_ms,mean_data_wait_ms,data_wait_pct,compute_pct,comms_pct,data_pct,dir
+mobilenet_v2,1,CPU loader,256,fp32,8,25,209.1,10.79,5.2,98.2,0.0,1.8,results/philip/profiles/prof-cpu-mobilenet_v2-1gpu
+mobilenet_v2,4,CPU loader,256,fp32,8,25,223.59,17.7,7.9,92.0,4.9,3.1,results/philip/profiles/prof-cpu-mobilenet_v2-4gpu
+resnet18,1,CPU loader,256,fp32,8,25,230.04,123.91,53.9,70.7,0.0,29.3,results/philip/profiles/prof-cpu-resnet18-1gpu
+resnet18,4,CPU loader,256,fp32,8,25,212.65,71.57,33.7,61.3,24.4,14.3,results/philip/profiles/prof-cpu-resnet18-4gpu

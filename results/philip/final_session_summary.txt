@@ -1,0 +1,53 @@
+('mobilenet_v2', 'cpu', 'fp32', 25): n=3, mean=2778.6 img/s, sample SD=8.5
+('mobilenet_v2', 'gpures', 'bf16', 25): n=3, mean=5347.0 img/s, sample SD=86.4
+('mobilenet_v2', 'gpures', 'fp32', 10): n=3, mean=5305.1 img/s, sample SD=235.8
+('mobilenet_v2', 'gpures', 'fp32', 25): n=3, mean=5577.7 img/s, sample SD=3.4
+('mobilenet_v2', 'gpures', 'fp32', 50): n=3, mean=5168.9 img/s, sample SD=5.0
+('resnet18', 'cpu', 'fp32', 25): n=3, mean=2824.1 img/s, sample SD=20.6
+('resnet18', 'gpures', 'bf16', 25): n=3, mean=11634.8 img/s, sample SD=21.1
+('resnet18', 'gpures', 'fp32', 10): n=3, mean=9751.6 img/s, sample SD=1.6
+('resnet18', 'gpures', 'fp32', 25): n=3, mean=9749.1 img/s, sample SD=4.1
+('resnet18', 'gpures', 'fp32', 50): n=3, mean=9737.6 img/s, sample SD=18.7
+Successful extension runs: 30 / 30
+Successful measured benchmark GPU-hours: 16.308
+Job 62257780: COMPLETED, 0.014 allocated GPU-hours
+Job 62257783: COMPLETED, 0.062 allocated GPU-hours
+Job 62257784: COMPLETED, 0.014 allocated GPU-hours
+Job 62257785: COMPLETED, 0.053 allocated GPU-hours
+Job 62257801: COMPLETED, 0.046 allocated GPU-hours
+Job 62257803: COMPLETED, 0.097 allocated GPU-hours
+Job 62257804: COMPLETED, 0.055 allocated GPU-hours
+Job 62257807: COMPLETED, 0.089 allocated GPU-hours
+Job 62258358_6: COMPLETED, 0.779 allocated GPU-hours
+Job 62258427_0: COMPLETED, 0.628 allocated GPU-hours
+Job 62258427_1: COMPLETED, 0.621 allocated GPU-hours
+Job 62258427_2: COMPLETED, 0.640 allocated GPU-hours
+Job 62258427_3: COMPLETED, 0.762 allocated GPU-hours
+Job 62258427_4: COMPLETED, 0.766 allocated GPU-hours
+Job 62258427_5: COMPLETED, 0.762 allocated GPU-hours
+Job 62258427_7: COMPLETED, 0.763 allocated GPU-hours
+Job 62258427_8: COMPLETED, 0.766 allocated GPU-hours
+Job 62258427_9: COMPLETED, 0.764 allocated GPU-hours
+Job 62258427_10: COMPLETED, 0.768 allocated GPU-hours
+Job 62258427_11: COMPLETED, 0.769 allocated GPU-hours
+Job 62258427_12: COMPLETED, 0.766 allocated GPU-hours
+Job 62258427_13: COMPLETED, 0.766 allocated GPU-hours
+Job 62258427_14: COMPLETED, 0.790 allocated GPU-hours
+Job 62258427_15: COMPLETED, 0.622 allocated GPU-hours
+Job 62258427_16: COMPLETED, 0.620 allocated GPU-hours
+Job 62258427_17: COMPLETED, 0.618 allocated GPU-hours
+Job 62258427_18: COMPLETED, 0.766 allocated GPU-hours
+Job 62258427_19: COMPLETED, 0.814 allocated GPU-hours
+Job 62258427_20: COMPLETED, 0.759 allocated GPU-hours
+Job 62258427_21: COMPLETED, 0.783 allocated GPU-hours
+Job 62258427_22: COMPLETED, 0.769 allocated GPU-hours
+Job 62258427_23: COMPLETED, 0.759 allocated GPU-hours
+Job 62258427_24: COMPLETED, 0.762 allocated GPU-hours
+Job 62258427_25: COMPLETED, 0.764 allocated GPU-hours
+Job 62258427_26: COMPLETED, 0.764 allocated GPU-hours
+Job 62258427_27: COMPLETED, 0.759 allocated GPU-hours
+Job 62258427_28: COMPLETED, 0.764 allocated GPU-hours
+Job 62258427_29: COMPLETED, 0.811 allocated GPU-hours
+SESSION ALLOCATED GPU-HOURS: 22.675
+Allocation hours for COMPLETED jobs: 22.675
+Allocation hours include initialization, warm-up, and elapsed time in failed jobs. Iris gives charged usage.

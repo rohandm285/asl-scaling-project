@@ -1,0 +1,25 @@
+{
+  "model": "mobilenet_v2",
+  "pipeline": "gpures",
+  "precision": "fp32",
+  "bucket_mb": 50,
+  "repeat": 1,
+  "case_index": 12,
+  "gpus": 4,
+  "array_job_id": "62258427",
+  "code_commit": "4f052a6ee0193e29add438a9014d259efb9bd2e6",
+  "minimum_measured_seconds": 420.0,
+  "measured_seconds": 492.0309021472931,
+  "images_processed": 2544640,
+  "throughput_img_s": 5171.7076892829855,
+  "gpu_util_pct": 100.0,
+  "gpu_util_samples": 982,
+  "peak_mem_GB": 22.33519616,
+  "process_elapsed_s": 665.6028416951885,
+  "outside_timed_region_s": 173.57193954789545,
+  "measured_gpu_hours": 0.5467010023858813,
+  "windows": [
+    "window_01",
+    "window_02"
+  ]
+}

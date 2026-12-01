@@ -1,0 +1,22 @@
+{
+  "model": "mobilenet_v2",
+  "world_size": 1,
+  "per_gpu_batch": 256,
+  "precision": "fp32",
+  "bucket_mb": 25,
+  "workers": 8,
+  "steps": 20,
+  "mean_step_ms": 209.09858494997025,
+  "mean_data_wait_ms": 10.790387488668784,
+  "data_wait_fraction": 0.05160430660614244,
+  "profiler_bucket_seconds": {
+    "compute": 11.423483813999994,
+    "communication": 0.0,
+    "data": 0.20708805200000263
+  },
+  "profiler_bucket_fraction": {
+    "compute": 0.982194508199086,
+    "communication": 0.0,
+    "data": 0.017805491800913884
+  }
+}

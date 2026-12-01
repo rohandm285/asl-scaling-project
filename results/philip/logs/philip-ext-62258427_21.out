@@ -1,0 +1,117 @@
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CASE 21 {"model": "resnet18", "pipeline": "gpures", "precision": "bf16", "bucket_mb": 25, "repeat": 1} STEPS 300
+GPU-resident pipeline: decoding 17400 images per rank at 200px (~2.09 GB/rank)...
+  10752/17400 decoded
+GPU-resident pipeline ready in 63.6s (17400 images, 2.09 GB/rank). The CPU input pipeline is now out of the loop.
+model resnet18: 11.19M parameters, gradient size 44.8 MB in fp32
+world_size 4 | per-GPU batch 256 | global batch 1024
+optimizer adamw | input pipeline GPU-resident
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+timing: 300 steps
+  step 100/300  11647.9 img/s
+  step 200/300  11649.1 img/s
+  step 300/300  11649.3 img/s
+
+======================================================================
+model            resnet18
+GPUs             4
+per-GPU batch    256
+global batch     1024
+THROUGHPUT       11649.2 img/s
+median step      87.89 ms (p90 87.93 ms)
+peak GPU memory  5.59 GB
+GPU utilization  99.9% mean, 100% median (52 samples)
+======================================================================
+RESULT_TIMED model=resnet18 world_size=4 per_gpu_batch=256 global_batch=1024 throughput_img_s=11649.2 median_step_ms=87.89 peak_mem_GB=5.59 gpu_util_pct=99.9
+Measured training accumulated: 26.4s / 420.0s
+CASE 21 {"model": "resnet18", "pipeline": "gpures", "precision": "bf16", "bucket_mb": 25, "repeat": 1} STEPS 5374
+GPU-resident pipeline: decoding 17400 images per rank at 200px (~2.09 GB/rank)...
+  10752/17400 decoded
+GPU-resident pipeline ready in 60.6s (17400 images, 2.09 GB/rank). The CPU input pipeline is now out of the loop.
+model resnet18: 11.19M parameters, gradient size 44.8 MB in fp32
+world_size 4 | per-GPU batch 256 | global batch 1024
+optimizer adamw | input pipeline GPU-resident
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+timing: 5374 steps
+  step 100/5374  11651.9 img/s
+  step 200/5374  11653.4 img/s
+  step 300/5374  11654.1 img/s
+  step 400/5374  11654.1 img/s
+  step 500/5374  11654.1 img/s
+  step 600/5374  11654.3 img/s
+  step 700/5374  11654.5 img/s
+  step 800/5374  11654.7 img/s
+  step 900/5374  11654.8 img/s
+  step 1000/5374  11654.9 img/s
+  step 1100/5374  11655.0 img/s
+  step 1200/5374  11655.1 img/s
+  step 1300/5374  11655.1 img/s
+  step 1400/5374  11655.1 img/s
+  step 1500/5374  11655.2 img/s
+  step 1600/5374  11655.3 img/s
+  step 1700/5374  11655.3 img/s
+  step 1800/5374  11655.4 img/s
+  step 1900/5374  11655.5 img/s
+  step 2000/5374  11655.6 img/s
+  step 2100/5374  11655.6 img/s
+  step 2200/5374  11655.7 img/s
+  step 2300/5374  11655.8 img/s
+  step 2400/5374  11655.8 img/s
+  step 2500/5374  11655.9 img/s
+  step 2600/5374  11656.0 img/s
+  step 2700/5374  11656.0 img/s
+  step 2800/5374  11656.0 img/s
+  step 2900/5374  11656.1 img/s
+  step 3000/5374  11656.2 img/s
+  step 3100/5374  11656.2 img/s
+  step 3200/5374  11656.2 img/s
+  step 3300/5374  11656.3 img/s
+  step 3400/5374  11656.3 img/s
+  step 3500/5374  11656.4 img/s
+  step 3600/5374  11656.4 img/s
+  step 3700/5374  11656.4 img/s
+  step 3800/5374  11656.5 img/s
+  step 3900/5374  11656.5 img/s
+  step 4000/5374  11656.5 img/s
+  step 4100/5374  11656.5 img/s
+  step 4200/5374  11656.6 img/s
+  step 4300/5374  11656.6 img/s
+  step 4400/5374  11656.6 img/s
+  step 4500/5374  11656.6 img/s
+  step 4600/5374  11656.7 img/s
+  step 4700/5374  11656.7 img/s
+  step 4800/5374  11656.7 img/s
+  step 4900/5374  11656.7 img/s
+  step 5000/5374  11656.7 img/s
+  step 5100/5374  11656.8 img/s
+  step 5200/5374  11656.8 img/s
+  step 5300/5374  11656.8 img/s
+
+======================================================================
+model            resnet18
+GPUs             4
+per-GPU batch    256
+global batch     1024
+THROUGHPUT       11656.8 img/s
+median step      87.84 ms (p90 87.87 ms)
+peak GPU memory  5.59 GB
+GPU utilization  100.0% mean, 100% median (943 samples)
+======================================================================
+RESULT_TIMED model=resnet18 world_size=4 per_gpu_batch=256 global_batch=1024 throughput_img_s=11656.8 median_step_ms=87.84 peak_mem_GB=5.59 gpu_util_pct=100.0
+Measured training accumulated: 498.5s / 420.0s
+EXTENSION_COMPLETE {"model": "resnet18", "pipeline": "gpures", "precision": "bf16", "bucket_mb": 25, "repeat": 1, "case_index": 21, "gpus": 4, "array_job_id": "62258427", "code_commit": "4f052a6ee0193e29add438a9014d259efb9bd2e6", "minimum_measured_seconds": 420.0, "measured_seconds": 498.4542737007141, "images_processed": 5810176, "throughput_img_s": 11656.387168401714, "gpu_util_pct": 99.99698492462312, "gpu_util_samples": 995, "peak_mem_GB": 5.585245184, "process_elapsed_s": 664.8947487417608, "outside_timed_region_s": 166.44047504104674, "measured_gpu_hours": 0.5538380818896823, "windows": ["window_01", "window_02"]}

@@ -1,0 +1,48 @@
+profiling resnet18 | world_size 4 | per-GPU batch 256 | precision fp32
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+
+====================================================================
+wall-clock mean step time :   212.65 ms
+  of which waiting on data:    71.57 ms (33.7%)
+
+profiler event time, bucketed:
+  compute           6.123 s    61.3%
+  communication     2.436 s    24.4%
+  data              1.424 s    14.3%
+====================================================================
+
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                     record_param_comms         0.26%      10.754ms         0.34%      14.100ms     117.497us        1.214s        38.19%        1.214s      10.121ms           120  
+ncclDevKernel_AllReduce_Sum_f32_RING_LL(ncclDevKerne...         0.00%       0.000us         0.00%       0.000us       0.000us        1.214s        38.18%        1.214s      30.353ms            40  
+                                        nccl:all_reduce         0.00%       0.000us         0.00%       0.000us       0.000us        1.214s        38.18%        1.214s      30.353ms            40  
+                             aten::convolution_backward         0.90%      37.569ms         1.74%      72.481ms     181.203us     701.047ms        22.05%     701.047ms       1.753ms           400  
+                        DistributedDataParallel.forward         0.00%       0.000us         0.00%       0.000us       0.000us     602.358ms        18.94%     602.358ms      30.118ms            20  
+                        aten::cudnn_batch_norm_backward         0.26%      11.014ms         0.57%      23.618ms      59.045us     329.929ms        10.38%     329.929ms     824.822us           400  
+                                aten::cudnn_convolution         0.57%      23.658ms         0.89%      37.028ms      92.570us     287.023ms         9.03%     287.023ms     717.558us           400  
+void cudnn::engines_precompiled::nchwToNhwcKernel<fl...         0.00%       0.000us         0.00%       0.000us       0.000us     242.051ms         7.61%     242.051ms     104.332us          2320  
+                                 aten::cudnn_batch_norm         0.41%      17.020ms         0.81%      33.685ms      84.212us     186.711ms         5.87%     186.711ms     466.777us           400  
+                                            aten::copy_         0.30%      12.323ms         0.83%      34.607ms      13.954us     134.096ms         4.22%     134.096ms      54.071us          2480  
+                         Memcpy HtoD (Pinned -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us     128.470ms         4.04%     128.470ms       3.212ms            40  
+void cudnn::bn_bw_1C11_kernel_new<float, float, floa...         0.00%       0.000us         0.00%       0.000us       0.000us     123.447ms         3.88%     123.447ms       6.172ms            20  
+void cudnn::bn_bw_1C11_kernel_new<float, float, floa...         0.00%       0.000us         0.00%       0.000us       0.000us     123.066ms         3.87%     123.066ms       1.538ms            80  
+sm80_xmma_fprop_implicit_gemm_tf32f32_tf32f32_f32_nh...         0.00%       0.000us         0.00%       0.000us       0.000us     102.053ms         3.21%     102.053ms     364.476us           280  
+sm80_xmma_wgrad_implicit_gemm_indexed_tf32f32_tf32f3...         0.00%       0.000us         0.00%       0.000us       0.000us      97.308ms         3.06%      97.308ms       1.216ms            80  
+void cudnn::bn_bw_1C11_kernel_new<float, float, floa...         0.00%       0.000us         0.00%       0.000us       0.000us      83.415ms         2.62%      83.415ms     278.051us           300  
+                 aten::max_pool2d_with_indices_backward         0.01%     530.047us         0.03%       1.387ms      69.352us      81.939ms         2.58%      90.848ms       4.542ms            20  
+void at::native::(anonymous namespace)::max_pool_bac...         0.00%       0.000us         0.00%       0.000us       0.000us      81.939ms         2.58%      81.939ms       4.097ms            20  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 4.168s
+Self CUDA time total: 3.180s
+
+
+wrote prof-cpu-resnet18-4gpu/breakdown.json and trace.json
+Open trace.json at chrome://tracing to see the timeline.

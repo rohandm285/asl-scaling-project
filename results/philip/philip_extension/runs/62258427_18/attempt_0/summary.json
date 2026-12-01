@@ -1,0 +1,25 @@
+{
+  "model": "resnet18",
+  "pipeline": "gpures",
+  "precision": "fp32",
+  "bucket_mb": 25,
+  "repeat": 1,
+  "case_index": 18,
+  "gpus": 4,
+  "array_job_id": "62258427",
+  "code_commit": "4f052a6ee0193e29add438a9014d259efb9bd2e6",
+  "minimum_measured_seconds": 420.0,
+  "measured_seconds": 497.6870379447937,
+  "images_processed": 4849664,
+  "throughput_img_s": 9744.404877464283,
+  "gpu_util_pct": 99.99698189134809,
+  "gpu_util_samples": 994,
+  "peak_mem_GB": 8.094159872,
+  "process_elapsed_s": 663.6614453439834,
+  "outside_timed_region_s": 165.97440739918966,
+  "measured_gpu_hours": 0.5529855977164374,
+  "windows": [
+    "window_01",
+    "window_02"
+  ]
+}
