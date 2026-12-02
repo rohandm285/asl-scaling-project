@@ -20,3 +20,4 @@ ourhands/
 # logs/*.log
 # out-*/history.json
 # figures/
+.DS_Store
