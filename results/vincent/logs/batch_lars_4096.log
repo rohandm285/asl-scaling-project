@@ -1,0 +1,59 @@
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+model mobilenet_v2: 2.26M parameters, gradient size 9.0 MB in fp32
+world_size 16 | per-GPU batch 256 | global batch 4096
+optimizer lars | input pipeline CPU DataLoader
+lr 4.000e+00 (scale_lr=True) | 16 steps/epoch | 320 total steps
+train 69600 | val 8700 | classes 29
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+(gpu util sampling unavailable: Invalid Argument); pip install nvidia-ml-py to enable
+epoch 1: train_loss 2.5014, val_loss 7.6456, val_acc 0.0345, epoch_time 12.2s
+step 20: loss 1.2815, lr 2.500e+00, img/s 4346.4, time 188.5ms
+epoch 2: train_loss 1.0506, val_loss 5.0372, val_acc 0.0362, epoch_time 7.8s
+step 40: loss 0.7871, lr 3.994e+00, img/s 6745.7, time 242.9ms
+epoch 3: train_loss 0.7786, val_loss 2.5595, val_acc 0.3068, epoch_time 8.4s
+step 60: loss 0.7079, lr 3.914e+00, img/s 8266.5, time 297.3ms
+epoch 4: train_loss 0.7163, val_loss 0.8878, val_acc 0.8016, epoch_time 7.9s
+step 80: loss 0.6718, lr 3.743e+00, img/s 9615.8, time 340.8ms
+epoch 5: train_loss 0.6920, val_loss 0.4849, val_acc 0.9351, epoch_time 8.0s
+epoch 6: train_loss 0.6823, val_loss 0.3582, val_acc 0.9261, epoch_time 7.9s
+step 100: loss 0.6678, lr 3.489e+00, img/s 4343.3, time 188.6ms
+epoch 7: train_loss 0.6792, val_loss 0.5273, val_acc 0.8969, epoch_time 7.9s
+step 120: loss 0.6528, lr 3.165e+00, img/s 6936.3, time 236.2ms
+epoch 8: train_loss 0.6720, val_loss 0.7247, val_acc 0.8523, epoch_time 8.1s
+step 140: loss 0.6596, lr 2.785e+00, img/s 8064.7, time 304.7ms
+epoch 9: train_loss 0.6707, val_loss 0.2494, val_acc 0.9663, epoch_time 7.9s
+TIME_TO_ACC 0.95: 76.4s after 9 epochs
+step 160: loss 0.6554, lr 2.369e+00, img/s 9807.6, time 334.1ms
+epoch 10: train_loss 0.6619, val_loss 0.4425, val_acc 0.9214, epoch_time 7.7s
+epoch 11: train_loss 0.6649, val_loss 0.2482, val_acc 0.9679, epoch_time 7.8s
+step 180: loss 0.6716, lr 1.935e+00, img/s 4479.7, time 182.9ms
+epoch 12: train_loss 0.6593, val_loss 0.4890, val_acc 0.9034, epoch_time 7.7s
+step 200: loss 0.6494, lr 1.503e+00, img/s 6751.6, time 242.7ms
+epoch 13: train_loss 0.6556, val_loss 0.3577, val_acc 0.9298, epoch_time 8.0s
+step 220: loss 0.6534, lr 1.096e+00, img/s 8181.1, time 300.4ms
+epoch 14: train_loss 0.6509, val_loss 0.2628, val_acc 0.9638, epoch_time 7.8s
+step 240: loss 0.6468, lr 7.312e-01, img/s 9707.2, time 337.6ms
+epoch 15: train_loss 0.6507, val_loss 0.4445, val_acc 0.9183, epoch_time 7.8s
+epoch 16: train_loss 0.6503, val_loss 0.3568, val_acc 0.9310, epoch_time 7.9s
+step 260: loss 0.6548, lr 4.267e-01, img/s 4394.0, time 186.4ms
+epoch 17: train_loss 0.6477, val_loss 0.2758, val_acc 0.9522, epoch_time 7.7s
+step 280: loss 0.6540, lr 1.967e-01, img/s 7390.4, time 221.7ms
+epoch 18: train_loss 0.6482, val_loss 0.3209, val_acc 0.9437, epoch_time 7.8s
+step 300: loss 0.6505, lr 5.226e-02, img/s 8300.0, time 296.1ms
+epoch 19: train_loss 0.6482, val_loss 0.2405, val_acc 0.9602, epoch_time 7.8s
+step 320: loss 0.6521, lr 1.290e-04, img/s 9890.8, time 331.3ms
+epoch 20: train_loss 0.6462, val_loss 0.2547, val_acc 0.9559, epoch_time 7.7s
+RESULT model=mobilenet_v2 world_size=16 per_gpu_batch=256 global_batch=4096 median_img_s=8064.7 best_val_acc=0.9679 total_time_s=162.1 epochs_to_target=9 peak_mem_GB=20.22 time_to_target_s=76.37755966186523
