@@ -66,5 +66,7 @@ python plot_weak_limit.py
 ```
 
 Before plotting, move `out-pipe-*`, `out-workers-*` and any superseded sweep
-directories out of the repo — `plot_results.py` globs for `history.json`
-recursively and will read anything it finds.
+directories out of the repo. `plot_results.py` globs for `history.json`
+recursively, so anything left in an `out-*` directory becomes a point on the
+curves. It skips `results/` by default, since that holds archived artifacts
+rather than sweep output; `--include_results` reads it anyway.

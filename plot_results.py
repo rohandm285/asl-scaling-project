@@ -41,10 +41,18 @@ COLOURS = {"mobilenet_v2": "#1f77b4", "resnet18": "#ff7f0e",
 MARKERS = {"strong": "o", "weak": "s", "unknown": "^"}
 
 
-def load_runs(runs_dir):
+def load_runs(runs_dir, include_results=False):
     runs = []
     for path in sorted(glob.glob(os.path.join(runs_dir, "**", "history.json"),
                                  recursive=True)):
+        # results/ holds committed artifacts -- logs, figures, one-off runs
+        # somebody wanted kept. The sweep writes to out-*/ instead, so reading
+        # results/ adds whatever anyone has archived there as an extra point on
+        # the curves. Pass --include_results to read it anyway.
+        parts = os.path.normpath(path).split(os.sep)
+        if not include_results and "results" in parts:
+            print(f"skipping archived {path} (use --include_results to plot it)")
+            continue
         try:
             with open(path) as fh:
                 h = json.load(fh)
@@ -309,11 +317,14 @@ def main():
     ap.add_argument("--runs_dir", default=".",
                     help="Directory containing the out-*/ run folders")
     ap.add_argument("--out_dir", default="figures")
+    ap.add_argument("--include_results", action="store_true",
+                    help="also read history.json files under results/, which "
+                         "are archived artifacts rather than sweep output")
     ap.add_argument("--bandwidth_json", default=None,
                     help="Output of nccl_bench.py, enables the prediction plot")
     args = ap.parse_args()
 
-    runs = collapse_repeats(load_runs(args.runs_dir))
+    runs = collapse_repeats(load_runs(args.runs_dir, args.include_results))
     if not runs:
         raise SystemExit(f"no history.json found under {args.runs_dir}")
     print(f"found {len(runs)} runs:")
