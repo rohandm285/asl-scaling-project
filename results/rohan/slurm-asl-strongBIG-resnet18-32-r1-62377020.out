@@ -1,0 +1,26 @@
+model resnet18: 11.19M parameters, gradient size 44.8 MB in fp32
+world_size 32 | per-GPU batch 32 | global batch 1024
+optimizer adamw | input pipeline CPU DataLoader
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+/pscratch/sd/r/rohanm/perlmutter-class/dist_dl/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+timing: 300 steps
+  step 100/300  20652.5 img/s
+  step 200/300  21000.9 img/s
+  step 300/300  21279.6 img/s
+
+======================================================================
+model            resnet18
+GPUs             32
+per-GPU batch    32
+global batch     1024
+THROUGHPUT       21271.0 img/s
+median step      44.31 ms (p90 50.86 ms)
+peak GPU memory  0.97 GB
+GPU utilization  85.2% mean, 94% median (28 samples)
+======================================================================
+RESULT_TIMED model=resnet18 world_size=32 per_gpu_batch=32 global_batch=1024 throughput_img_s=21271.0 median_step_ms=44.31 peak_mem_GB=0.97 gpu_util_pct=85.2
