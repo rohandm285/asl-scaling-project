@@ -1,0 +1,7 @@
+Large-batch study: talking points
+
+Main point: "At a 16× larger batch, scaling the LR with batch size keeps accuracy within about half a point. With the LR left fixed, accuracy drops 2 points. LARS didn't help at this scale." Scaled-LR also reaches 95% fastest: in 1 epoch at 256 and 1,024, and in 30–44 s on 4–16 GPUs.
+
+Caveat to say out loud: one run per setting, and val accuracy moves a few points from epoch to epoch. So the gaps of 1.5–2 points suggest a trend but don't prove it. For the 1-GPU times, mention again that those jobs ran at half speed on a busy node.
+
+LARS: say "with trust coefficient 0.001 and 20 epochs, LARS was slower to 95% (6–9 epochs) and no more accurate." LARS was designed for batches much larger than 4,096, or for cases where plain LR scaling breaks down. Neither happened here.

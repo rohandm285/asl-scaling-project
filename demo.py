@@ -6,6 +6,12 @@ Live webcam demo. Runs on your laptop CPU from the checkpoint trained on Perlmut
 
 Press q to quit, SPACE to clear the spelled text.
 
+Side by side: pass a second checkpoint and both models predict the same crop
+every frame, each with its own CPU time per frame on screen. The first model
+(--ckpt) drives the spelled text; the second is shown for comparison.
+
+    python demo.py --ckpt mobilenet.pt --ckpt2 resnet18.pt
+
 Hand cropping: uses MediaPipe if it is installed, otherwise falls back to a
 fixed box in the middle of the frame that you hold your hand inside. The
 fallback works fine for a demo -- just tell the audience to aim for the box.
@@ -94,9 +100,25 @@ class HandCropper:
         return frame_bgr[y0:y0 + side, x0:x0 + side], (x0, y0, x0 + side, y0 + side), False
 
 
+def load_model(path):
+    ckpt = torch.load(path, map_location="cpu", weights_only=False)
+    model = build_model(ckpt["model_name"], len(ckpt["classes"]))
+    model.load_state_dict(ckpt["model_state"])
+    model.eval()
+    print(f"loaded {ckpt['model_name']} from {path} | {len(ckpt['classes'])} classes | "
+          f"val_acc {ckpt.get('val_acc', float('nan')):.4f}")
+    return model, ckpt
+
+
+SHORT_NAMES = {"mobilenet_v2": "MobileNetV2", "resnet18": "ResNet-18",
+               "resnet50": "ResNet-50", "scratch_cnn": "scratch CNN"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ckpt", default="best.pt")
+    ap.add_argument("--ckpt2", default=None,
+                    help="optional second checkpoint, shown side by side with its timing")
     ap.add_argument("--camera", type=int, default=0)
     ap.add_argument("--conf", type=float, default=0.70,
                     help="confidence needed before a letter is committed")
@@ -105,15 +127,17 @@ def main():
     ap.add_argument("--mirror", action="store_true", default=True)
     args = ap.parse_args()
 
-    ckpt = torch.load(args.ckpt, map_location="cpu", weights_only=False)
+    model, ckpt = load_model(args.ckpt)
     classes = ckpt["classes"]
     img_size = ckpt.get("img_size", 224)
-    model = build_model(ckpt["model_name"], len(classes))
-    model.load_state_dict(ckpt["model_state"])
-    model.eval()
+    models_ = [(model, SHORT_NAMES.get(ckpt["model_name"], ckpt["model_name"]))]
+    if args.ckpt2:
+        model2, ckpt2 = load_model(args.ckpt2)
+        if ckpt2["classes"] != classes or ckpt2.get("img_size", 224) != img_size:
+            raise SystemExit("--ckpt2 must use the same classes and image size as --ckpt")
+        models_.append((model2, SHORT_NAMES.get(ckpt2["model_name"], ckpt2["model_name"])))
     torch.set_num_threads(max(1, torch.get_num_threads()))
-    print(f"loaded {ckpt['model_name']} | {len(classes)} classes | "
-          f"val_acc {ckpt.get('val_acc', float('nan')):.4f}")
+    ms_avg = [None] * len(models_)   # smoothed CPU milliseconds per frame, per model
 
     tf = T.Compose([
         T.ToPILImage(),
@@ -142,15 +166,21 @@ def main():
 
         crop, (x0, y0, x1, y1), detected = cropper(frame)
 
-        label, conf = "-", 0.0
+        preds = [("-", 0.0)] * len(models_)
         if crop.size > 0:
             rgb = cv2.cvtColor(crop, cv2.COLOR_BGR2RGB)
-            with torch.no_grad():
-                logits = model(tf(rgb).unsqueeze(0))
-                probs = torch.softmax(logits, dim=1)[0]
+            x = tf(rgb).unsqueeze(0)
+            preds = []
+            for i, (m, _) in enumerate(models_):
+                t0 = time.perf_counter()
+                with torch.no_grad():
+                    probs = torch.softmax(m(x), dim=1)[0]
+                ms = (time.perf_counter() - t0) * 1000
+                ms_avg[i] = ms if ms_avg[i] is None else 0.9 * ms_avg[i] + 0.1 * ms
                 idx = int(probs.argmax())
-                label, conf = classes[idx], float(probs[idx])
-            history.append((label, conf))
+                preds.append((classes[idx], float(probs[idx])))
+            history.append(preds[0])
+        label, conf = preds[0]
 
         # ---- commit logic: majority vote over the window, above threshold ----
         if len(history) == history.maxlen:
@@ -173,10 +203,19 @@ def main():
         # ---- drawing ----
         colour = (0, 220, 0) if detected else (0, 165, 255)
         cv2.rectangle(frame, (x0, y0), (x1, y1), colour, 2)
-        cv2.rectangle(frame, (0, 0), (frame.shape[1], 70), (25, 25, 35), -1)
-        cv2.putText(frame, f"{label}  {conf*100:4.1f}%", (14, 48),
-                    cv2.FONT_HERSHEY_SIMPLEX, 1.3, (240, 240, 240), 2)
-        cv2.putText(frame, f"{fps:4.1f} fps", (frame.shape[1] - 150, 44),
+        if len(models_) == 1:
+            cv2.rectangle(frame, (0, 0), (frame.shape[1], 70), (25, 25, 35), -1)
+            cv2.putText(frame, f"{label}  {conf*100:4.1f}%", (14, 48),
+                        cv2.FONT_HERSHEY_SIMPLEX, 1.3, (240, 240, 240), 2)
+        else:
+            cv2.rectangle(frame, (0, 0), (frame.shape[1], 104), (25, 25, 35), -1)
+            for i, ((_, name), (l, c)) in enumerate(zip(models_, preds)):
+                ms = f"{ms_avg[i]:5.0f} ms/frame" if ms_avg[i] is not None else ""
+                cv2.putText(frame, f"{name:12s} {l:>7s} {c*100:4.0f}%  {ms}",
+                            (14, 40 + 44 * i), cv2.FONT_HERSHEY_SIMPLEX, 0.85,
+                            (240, 240, 240) if i == 0 else (180, 180, 190), 2)
+        fps_y = 44 if len(models_) == 1 else 134   # below the two-line header
+        cv2.putText(frame, f"{fps:4.1f} fps", (frame.shape[1] - 150, fps_y),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.7, (150, 150, 160), 2)
 
         h = frame.shape[0]
