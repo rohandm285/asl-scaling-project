@@ -1,0 +1,25 @@
+model resnet18: 11.19M parameters, gradient size 44.8 MB in fp32
+world_size 1 | per-GPU batch 1024 | global batch 1024
+optimizer adamw | input pipeline CPU DataLoader
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+[W1130 18:19:53.916404799 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 4116709376 bytes (free: 1218772992, total: 42404806656).
+  warmup 25/50
+  warmup 50/50
+timing: 300 steps
+  step 100/300  625.0 img/s
+  step 200/300  617.2 img/s
+  step 300/300  621.1 img/s
+
+======================================================================
+model            resnet18
+GPUs             1
+per-GPU batch    1024
+global batch     1024
+THROUGHPUT       621.1 img/s
+median step      398.46 ms (p90 7071.36 ms)
+peak GPU memory  23.22 GB
+GPU utilization  24.5% mean, 0% median (959 samples)
+======================================================================
+RESULT_TIMED model=resnet18 world_size=1 per_gpu_batch=1024 global_batch=1024 throughput_img_s=621.1 median_step_ms=398.46 peak_mem_GB=23.22 gpu_util_pct=24.5
