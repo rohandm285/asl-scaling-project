@@ -1,0 +1,38 @@
+model mobilenet_v2: 2.26M parameters, gradient size 9.0 MB in fp32
+world_size 4 | per-GPU batch 256 | global batch 1024
+optimizer adamw | input pipeline CPU DataLoader
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+timing: 1596 steps
+  step 100/1596  3468.2 img/s
+  step 200/1596  3593.8 img/s
+  step 300/1596  3601.2 img/s
+  step 400/1596  3673.8 img/s
+  step 500/1596  3633.3 img/s
+  step 600/1596  3687.7 img/s
+  step 700/1596  3668.0 img/s
+  step 800/1596  3693.8 img/s
+  step 900/1596  3679.5 img/s
+  step 1000/1596  3692.6 img/s
+  step 1100/1596  3681.2 img/s
+  step 1200/1596  3690.1 img/s
+  step 1300/1596  3681.8 img/s
+  step 1400/1596  3693.3 img/s
+  step 1500/1596  3680.4 img/s
+
+======================================================================
+model            mobilenet_v2
+GPUs             4
+per-GPU batch    256
+global batch     1024
+THROUGHPUT       3691.0 img/s
+median step      203.75 ms (p90 342.20 ms)
+peak GPU memory  20.25 GB
+GPU utilization  80.4% mean, 99% median (878 samples)
+======================================================================
+RESULT_TIMED model=mobilenet_v2 world_size=4 per_gpu_batch=256 global_batch=1024 throughput_img_s=3691.0 median_step_ms=203.75 peak_mem_GB=20.25 gpu_util_pct=80.4

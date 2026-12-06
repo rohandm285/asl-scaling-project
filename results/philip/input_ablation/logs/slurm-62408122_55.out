@@ -1,0 +1,9 @@
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+Case 55: {'model': 'resnet18', 'augmentation': 'none', 'pipeline': 'cpu', 'workers': 0, 'repeat': 3}; timed steps=30; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_55/attempt_0/window_01/training.log
+Measured training: 39.4s / 480s
+Case 55: {'model': 'resnet18', 'augmentation': 'none', 'pipeline': 'cpu', 'workers': 0, 'repeat': 3}; timed steps=370; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_55/attempt_0/window_02/training.log
+Measured training: 517.6s / 480s
+STUDY_COMPLETE {"model": "resnet18", "augmentation": "none", "pipeline": "cpu", "workers": 0, "repeat": 3, "case_index": 55, "array_job_id": "62408122", "gpus": 4, "nodes": 1, "precision": "fp32", "bucket_mb": 25, "per_gpu_batch": 256, "minimum_measured_seconds": 480, "measured_seconds": 517.6257064342499, "images_processed": 409600, "throughput_img_s": 791.3053677754863, "mean_step_ms": 1294.0642660856247, "dominant_window_median_step_ms": 1289.0136241912842, "dominant_window_p90_step_ms": 1325.6001472473145, "rank0_gpu_util_pct": 9.989351403678606, "peak_mem_GB": 6.004068352, "process_elapsed_s": 659.0033295890316, "outside_timed_region_s": 141.37762315478176, "measured_node_hours": 0.1437849184539583, "measured_gpu_hours": 0.5751396738158332, "git_commit": "e1b752b23b171044db401ea439746295cf2c09cc", "slurm_nodes": "nid001081", "windows": [{"directory": "window_01", "seconds": 39.38204264640808, "median_step_ms": 1334.4743251800537, "p90_step_ms": 1382.7686309814453}, {"directory": "window_02", "seconds": 478.2436637878418, "median_step_ms": 1289.0136241912842, "p90_step_ms": 1325.6001472473145}]}

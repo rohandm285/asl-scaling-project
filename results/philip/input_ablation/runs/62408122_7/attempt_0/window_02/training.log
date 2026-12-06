@@ -1,0 +1,79 @@
+GPU-resident pipeline: decoding 17400 images per rank at 200px (~2.09 GB/rank)...
+  10752/17400 decoded
+GPU-resident pipeline ready in 60.5s (17400 images, 2.09 GB/rank). The CPU input pipeline is now out of the loop.
+model resnet18: 11.19M parameters, gradient size 44.8 MB in fp32
+world_size 4 | per-GPU batch 256 | global batch 1024
+optimizer adamw | input pipeline GPU-resident
+lr 1.000e-03 (scale_lr=False) | 67 steps/epoch | 1340 total steps
+train 69600 | val 8700 | classes 29
+warmup: 50 steps
+  warmup 25/50
+  warmup 50/50
+/pscratch/sd/p/pvg17/perlmutter-class/dist_dl/lib/python3.13/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+timing: 5364 steps
+  step 100/5364  10465.7 img/s
+  step 200/5364  10466.4 img/s
+  step 300/5364  10466.7 img/s
+  step 400/5364  10466.1 img/s
+  step 500/5364  10465.3 img/s
+  step 600/5364  10464.6 img/s
+  step 700/5364  10464.1 img/s
+  step 800/5364  10463.7 img/s
+  step 900/5364  10463.4 img/s
+  step 1000/5364  10463.3 img/s
+  step 1100/5364  10463.1 img/s
+  step 1200/5364  10463.0 img/s
+  step 1300/5364  10462.9 img/s
+  step 1400/5364  10462.9 img/s
+  step 1500/5364  10462.9 img/s
+  step 1600/5364  10462.9 img/s
+  step 1700/5364  10462.9 img/s
+  step 1800/5364  10462.9 img/s
+  step 1900/5364  10463.0 img/s
+  step 2000/5364  10463.0 img/s
+  step 2100/5364  10463.0 img/s
+  step 2200/5364  10463.1 img/s
+  step 2300/5364  10463.1 img/s
+  step 2400/5364  10463.1 img/s
+  step 2500/5364  10463.1 img/s
+  step 2600/5364  10463.2 img/s
+  step 2700/5364  10463.2 img/s
+  step 2800/5364  10463.2 img/s
+  step 2900/5364  10463.2 img/s
+  step 3000/5364  10463.3 img/s
+  step 3100/5364  10463.3 img/s
+  step 3200/5364  10463.3 img/s
+  step 3300/5364  10463.3 img/s
+  step 3400/5364  10463.3 img/s
+  step 3500/5364  10463.3 img/s
+  step 3600/5364  10463.4 img/s
+  step 3700/5364  10463.4 img/s
+  step 3800/5364  10463.4 img/s
+  step 3900/5364  10463.4 img/s
+  step 4000/5364  10463.5 img/s
+  step 4100/5364  10463.5 img/s
+  step 4200/5364  10463.5 img/s
+  step 4300/5364  10463.5 img/s
+  step 4400/5364  10463.5 img/s
+  step 4500/5364  10463.6 img/s
+  step 4600/5364  10463.6 img/s
+  step 4700/5364  10463.6 img/s
+  step 4800/5364  10463.7 img/s
+  step 4900/5364  10463.7 img/s
+  step 5000/5364  10463.7 img/s
+  step 5100/5364  10463.8 img/s
+  step 5200/5364  10463.8 img/s
+  step 5300/5364  10463.8 img/s
+
+======================================================================
+model            resnet18
+GPUs             4
+per-GPU batch    256
+global batch     1024
+THROUGHPUT       10463.8 img/s
+median step      97.86 ms (p90 97.89 ms)
+peak GPU memory  8.09 GB
+GPU utilization  100.0% mean, 100% median (1049 samples)
+======================================================================
+RESULT_TIMED model=resnet18 world_size=4 per_gpu_batch=256 global_batch=1024 throughput_img_s=10463.8 median_step_ms=97.86 peak_mem_GB=8.09 gpu_util_pct=100.0

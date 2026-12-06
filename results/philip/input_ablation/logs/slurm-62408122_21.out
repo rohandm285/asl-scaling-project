@@ -1,0 +1,11 @@
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+Case 21: {'model': 'mobilenet_v2', 'augmentation': 'heavy', 'pipeline': 'cpu', 'workers': 8, 'repeat': 2}; timed steps=30; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_21/attempt_0/window_01/training.log
+Measured training: 13.0s / 480s
+Case 21: {'model': 'mobilenet_v2', 'augmentation': 'heavy', 'pipeline': 'cpu', 'workers': 8, 'repeat': 2}; timed steps=1182; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_21/attempt_0/window_02/training.log
+Measured training: 446.1s / 480s
+Case 21: {'model': 'mobilenet_v2', 'augmentation': 'heavy', 'pipeline': 'cpu', 'workers': 8, 'repeat': 2}; timed steps=102; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_21/attempt_0/window_03/training.log
+Measured training: 483.9s / 480s
+STUDY_COMPLETE {"model": "mobilenet_v2", "augmentation": "heavy", "pipeline": "cpu", "workers": 8, "repeat": 2, "case_index": 21, "array_job_id": "62408122", "gpus": 4, "nodes": 1, "precision": "fp32", "bucket_mb": 25, "per_gpu_batch": 256, "minimum_measured_seconds": 480, "measured_seconds": 483.9478781223297, "images_processed": 1345536, "throughput_img_s": 2780.3324713821407, "mean_step_ms": 368.30127710983993, "dominant_window_median_step_ms": 197.02696800231934, "dominant_window_p90_step_ms": 1091.1040306091309, "rank0_gpu_util_pct": 77.35625, "peak_mem_GB": 20.247480832, "process_elapsed_s": 592.2505377279595, "outside_timed_region_s": 108.30265960562974, "measured_node_hours": 0.1344299661450916, "measured_gpu_hours": 0.5377198645803664, "git_commit": "e1b752b23b171044db401ea439746295cf2c09cc", "slurm_nodes": "nid001213", "windows": [{"directory": "window_01", "seconds": 13.037131309509277, "median_step_ms": 204.16712760925293, "p90_step_ms": 1036.829948425293}, {"directory": "window_02", "seconds": 433.0488317012787, "median_step_ms": 197.02696800231934, "p90_step_ms": 1091.1040306091309}, {"directory": "window_03", "seconds": 37.86191511154175, "median_step_ms": 196.98333740234375, "p90_step_ms": 1001.0826587677002}]}
