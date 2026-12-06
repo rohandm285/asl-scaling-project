@@ -1,0 +1,49 @@
+{
+  "model": "resnet18",
+  "augmentation": "none",
+  "pipeline": "cpu",
+  "workers": 4,
+  "repeat": 2,
+  "case_index": 24,
+  "array_job_id": "62408122",
+  "gpus": 4,
+  "nodes": 1,
+  "precision": "fp32",
+  "bucket_mb": 25,
+  "per_gpu_batch": 256,
+  "minimum_measured_seconds": 480,
+  "measured_seconds": 488.1604537963867,
+  "images_processed": 1219584,
+  "throughput_img_s": 2498.3260944539606,
+  "mean_step_ms": 409.8744364369326,
+  "dominant_window_median_step_ms": 112.82992362976074,
+  "dominant_window_p90_step_ms": 1251.9769668579102,
+  "rank0_gpu_util_pct": 62.209062821833164,
+  "peak_mem_GB": 6.004068352,
+  "process_elapsed_s": 597.0296895287465,
+  "outside_timed_region_s": 108.86923573235981,
+  "measured_node_hours": 0.13560012605455188,
+  "measured_gpu_hours": 0.5424005042182075,
+  "git_commit": "e1b752b23b171044db401ea439746295cf2c09cc",
+  "slurm_nodes": "nid002248",
+  "windows": [
+    {
+      "directory": "window_01",
+      "seconds": 13.614864826202393,
+      "median_step_ms": 385.4217529296875,
+      "p90_step_ms": 1301.9921779632568
+    },
+    {
+      "directory": "window_02",
+      "seconds": 461.2819836139679,
+      "median_step_ms": 112.82992362976074,
+      "p90_step_ms": 1251.9769668579102
+    },
+    {
+      "directory": "window_03",
+      "seconds": 13.26360535621643,
+      "median_step_ms": 118.43180656433105,
+      "p90_step_ms": 1298.511028289795
+    }
+  ]
+}

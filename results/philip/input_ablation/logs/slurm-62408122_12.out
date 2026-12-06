@@ -1,0 +1,13 @@
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+CUDA ready: NVIDIA A100-SXM4-40GB
+Case 12: {'model': 'resnet18', 'augmentation': 'none', 'pipeline': 'cpu', 'workers': 8, 'repeat': 1}; timed steps=30; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_12/attempt_0/window_01/training.log
+Measured training: 14.9s / 480s
+Case 12: {'model': 'resnet18', 'augmentation': 'none', 'pipeline': 'cpu', 'workers': 8, 'repeat': 1}; timed steps=1031; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_12/attempt_0/window_02/training.log
+Measured training: 383.7s / 480s
+Case 12: {'model': 'resnet18', 'augmentation': 'none', 'pipeline': 'cpu', 'workers': 8, 'repeat': 1}; timed steps=297; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_12/attempt_0/window_03/training.log
+Measured training: 463.4s / 480s
+Case 12: {'model': 'resnet18', 'augmentation': 'none', 'pipeline': 'cpu', 'workers': 8, 'repeat': 1}; timed steps=69; log=/pscratch/sd/p/pvg17/asl/repo/results/philip/input_ablation/runs/62408122_12/attempt_0/window_04/training.log
+Measured training: 482.0s / 480s
+STUDY_COMPLETE {"model": "resnet18", "augmentation": "none", "pipeline": "cpu", "workers": 8, "repeat": 1, "case_index": 12, "array_job_id": "62408122", "gpus": 4, "nodes": 1, "precision": "fp32", "bucket_mb": 25, "per_gpu_batch": 256, "minimum_measured_seconds": 480, "measured_seconds": 481.97179079055786, "images_processed": 1461248, "throughput_img_s": 3031.81229258911, "mean_step_ms": 337.75178051195365, "dominant_window_median_step_ms": 104.71177101135254, "dominant_window_p90_step_ms": 809.1285228729248, "rank0_gpu_util_pct": 52.96695095948827, "peak_mem_GB": 6.004068352, "process_elapsed_s": 637.4827442641836, "outside_timed_region_s": 155.5109534736257, "measured_node_hours": 0.13388105299737718, "measured_gpu_hours": 0.5355242119895087, "git_commit": "e1b752b23b171044db401ea439746295cf2c09cc", "slurm_nodes": "nid001181", "windows": [{"directory": "window_01", "seconds": 14.895601511001587, "median_step_ms": 104.81071472167969, "p90_step_ms": 1225.367546081543}, {"directory": "window_02", "seconds": 368.81957173347473, "median_step_ms": 104.71177101135254, "p90_step_ms": 809.1285228729248}, {"directory": "window_03", "seconds": 79.65009808540344, "median_step_ms": 104.80332374572754, "p90_step_ms": 869.8973655700684}, {"directory": "window_04", "seconds": 18.6065194606781, "median_step_ms": 104.71796989440918, "p90_step_ms": 1031.3270092010498}]}

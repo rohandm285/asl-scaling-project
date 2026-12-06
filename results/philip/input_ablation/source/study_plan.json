@@ -1,0 +1,461 @@
+{
+  "requested_measured_node_hours": 8.0,
+  "planned_measured_node_hours": 8.0,
+  "planned_measured_gpu_hours": 32.0,
+  "seconds_per_case": 480,
+  "gpus_per_case": 4,
+  "nodes_per_case": 1,
+  "precision": "fp32",
+  "per_gpu_batch": 256,
+  "bucket_mb": 25,
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "cases": [
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 1
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 2
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "gpures",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 8,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 16,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 3
+    },
+    {
+      "model": "resnet18",
+      "augmentation": "heavy",
+      "pipeline": "cpu",
+      "workers": 4,
+      "repeat": 3
+    },
+    {
+      "model": "mobilenet_v2",
+      "augmentation": "none",
+      "pipeline": "cpu",
+      "workers": 0,
+      "repeat": 3
+    }
+  ],
+  "pilot_indices": [
+    13,
+    17,
+    18
+  ],
+  "data_root": "/pscratch/sd/p/pvg17/asl/asl_alphabet_train/asl_alphabet_train",
+  "source_sha256": {
+    "capture_hands.py": "d7460522c7adde3e846247bdbef7d0dc7ff0c9c2866d45325dae8324561c2318",
+    "demo.py": "0f929439dfb5ef6b60db763e5f6b9c43700476e30ebb6041b16fec320848b227",
+    "eval_asl.py": "6d8f31e9e61c7442a7ddcc239eecfde3222acdd5c85d31568f1515bafb9bc295",
+    "gpu_pipeline.py": "2792282895105fafc10f38e5c46d7da0a28bc5920d4b70146dc3e6cd1ac31fbc",
+    "lars.py": "9a10d46cb6946dab91a7d7225d48cfb32a3f3b4bec98e03aa1b89909d50d8e16",
+    "nccl_bench.py": "d69b008614eb0478e71780eedcb529037f9df5e9efc4ad27f730f9532b16d2d4",
+    "plot_profile.py": "4df237163383518554eaa9215d5dbc18a7e483d9a2bc8c47da951b582ef751de",
+    "plot_results.py": "1ac9d1a752f21239f7d579a6165d335cb84fdc73f072296c3b6163a948a174f5",
+    "prepare_data.py": "e49a6fd7c97a24bf1208b9cff044b467fb6e1c72d5a77c8ee583b9a3e6d21957",
+    "profile_step.py": "77020157c78308f695ec84c315c7e03e31f6595de36a41b86aa6f32e54a4ace8",
+    "train_asl.py": "01ddba3a65dd2861048a005d4a482e686d050d43b80f0da33b1b1ee928f823bb",
+    "run_ddp.sh": "dde20ef5709e9947af4da6300b99de417c9c7f1529c860759e1e0d14c063768c",
+    "splits_block/train.txt": "0880d7f256a1cd3cf44bbc29b0e509cdd231ed326053c6a454dfe81c4aeec483",
+    "splits_block/val.txt": "85f8de54bf519c6fc22f24f3735f2871a1b2cd779991a97891aeee72e954711a",
+    "splits_block/test.txt": "e61ba56c313a5ca38f22daf542cc764b3b05d6063c64120a6a386e7dcf20d005",
+    "splits_block/meta.json": "536cfa7b25e14f36ada2aa723be0acd16fc1fffac3d782442667b5d82eca854a"
+  },
+  "git_commit": "e1b752b23b171044db401ea439746295cf2c09cc",
+  "python": "3.13.18 | packaged by conda-forge | (main, Oct 26 2026, 11:38:18) [GCC 15.3.0]"
+}
